@@ -1,0 +1,9 @@
+Subgroup,Model,N_HH,True_FIES_Pct,Selected_Pct,Capture_Rate_Pct,Inclusion_Err_Pct,Exclusion_Err_Pct
+Sector: Rural,Static PMT,3227,58.2,29.9,39.5,23.1,60.5
+Sector: Rural,Panel-History + Shocks ML,3227,58.2,34.8,47.8,20.2,52.2
+Sector: Urban,Static PMT,1488,58.1,30.2,35.1,32.4,64.9
+Sector: Urban,Panel-History + Shocks ML,1488,58.1,19.5,26.2,21.7,73.8
+Head: Female-Headed,Static PMT,1098,68.3,52.4,59.9,21.9,40.1
+Head: Female-Headed,Panel-History + Shocks ML,1098,68.3,50.0,60.1,17.9,39.9
+Head: Male-Headed,Static PMT,3617,55.1,23.2,29.9,29.0,70.1
+Head: Male-Headed,Panel-History + Shocks ML,3617,55.1,23.9,33.8,22.2,66.2

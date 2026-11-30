@@ -1,0 +1,28 @@
+# Raw microdata & large processed panel files
+data/raw/
+data/processed/
+*.parquet
+*.dta
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS & VS Code local files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Secrets & environment variables
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,4 @@
+Food_Security_Trajectory,N_HH,Share_Pct,Avg_Real_Welfare_2018N,Avg_Food_Share_Pct,Avg_Adult_Meals_Day,Avg_Shocks_Per_Wave,Food_Px_Shock_Freq_Pct,Avg_TLU,Avg_Commercial_Share_Pct,Rural_Pct
+1. Consistently Food-Secure (0 waves),406,31.3,246349.0,68.1,2.92,0.89,21.3,2.57,28.6,70.7
+2. Transitory Food Shortage (1–2 waves),717,55.2,219193.0,68.3,2.8,1.1,24.7,1.41,27.8,72.4
+3. Recurring / Chronic Shortage (3–5 waves),176,13.5,193911.0,69.6,2.65,1.33,27.2,0.86,26.4,70.0

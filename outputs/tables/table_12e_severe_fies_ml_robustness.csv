@@ -1,0 +1,5 @@
+Feature_Set,Model,W5_Base_Rate,ROC_AUC,PR_AUC,Top10_Prec,Top20_Prec
+Baseline (12),Logistic Regression,28.4%,0.6409,0.3948,44.8%,42.8%
+Baseline (12),Random Forest,28.4%,0.6326,0.3947,46.5%,44.3%
+Expanded (21),Logistic Regression,28.4%,0.6384,0.4023,48.6%,43.3%
+Expanded (21),Random Forest,28.4%,0.6218,0.4059,50.1%,44.0%

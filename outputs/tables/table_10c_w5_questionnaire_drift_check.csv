@@ -1,0 +1,3 @@
+Target,Baseline_ROC,Clean_Exp20_ROC,ROC_Diff,Baseline_PR,Clean_Exp20_PR,PR_Diff
+target_fies_modsev,0.6791,0.6736,-0.0055,0.7236,0.7216,-0.002
+target_shortage,0.6754,0.6661,-0.0094,0.5222,0.5121,-0.0101

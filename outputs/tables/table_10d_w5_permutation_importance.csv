@@ -1,0 +1,43 @@
+Target,Feature,Feature_Group,W5_PR_AUC_Drop,W5_ROC_AUC_Drop
+target_fies_modsev,zone,Baseline,0.0686,0.08981
+target_fies_modsev,shock_food_price,Baseline,0.01444,0.02013
+target_fies_modsev,head_edu_past,Baseline,0.01322,0.01366
+target_fies_modsev,shock_health_death,Baseline,0.0096,0.01093
+target_fies_modsev,comm_amenity_norm_ea,Expanded (New),0.00675,0.00051
+target_fies_modsev,shock_theft_conflict,Baseline,0.00606,0.00559
+target_fies_modsev,shock_climate_ag,Baseline,0.00443,0.00956
+target_fies_modsev,dwelling_owned,Expanded (New),0.00347,0.00235
+target_fies_modsev,head_female,Baseline,0.0032,0.00215
+target_fies_modsev,dependency_ratio,Baseline,0.00229,0.00112
+target_fies_modsev,veg_greenness_z,Expanded (New),0.00115,-0.00132
+target_fies_modsev,snet_any_received,Expanded (New),0.00095,0.00078
+target_fies_modsev,head_age,Baseline,0.00036,0.00026
+target_fies_modsev,hh_size_roster,Baseline,0.0,-7e-05
+target_fies_modsev,livestock_owner,Baseline,-6e-05,-5e-05
+target_fies_modsev,log_dist_road,Expanded (New),-6e-05,-3e-05
+target_fies_modsev,log_dist_market,Expanded (New),-0.00015,-0.00016
+target_fies_modsev,asset_index_z,Expanded (New),-0.00078,-0.001
+target_fies_modsev,ag_cultivator,Baseline,-0.00107,-0.00094
+target_fies_modsev,plot_any_owned_all,Expanded (New),-0.00243,-0.00185
+target_fies_modsev,credit_any_loan,Expanded (New),-0.00358,-0.00296
+target_shortage,shock_food_price,Baseline,0.02822,0.04345
+target_shortage,shock_climate_ag,Baseline,0.02589,0.04187
+target_shortage,shock_health_death,Baseline,0.02128,0.01614
+target_shortage,shock_theft_conflict,Baseline,0.0143,0.01108
+target_shortage,zone,Baseline,0.00774,0.02698
+target_shortage,asset_index_z,Expanded (New),0.00404,0.00267
+target_shortage,head_female,Baseline,0.00314,0.00216
+target_shortage,ag_cultivator,Baseline,0.00211,0.00176
+target_shortage,comm_amenity_norm_ea,Expanded (New),0.00187,0.0002
+target_shortage,livestock_owner,Baseline,0.00145,0.00194
+target_shortage,head_edu_past,Baseline,0.00137,0.00177
+target_shortage,hh_size_roster,Baseline,0.00112,0.00151
+target_shortage,log_dist_road,Expanded (New),0.00105,0.00141
+target_shortage,veg_greenness_z,Expanded (New),0.00081,0.00127
+target_shortage,dependency_ratio,Baseline,0.00067,0.0013
+target_shortage,head_age,Baseline,0.00024,0.00055
+target_shortage,snet_any_received,Expanded (New),-0.00068,0.00331
+target_shortage,plot_any_owned_all,Expanded (New),-0.00071,-0.00063
+target_shortage,log_dist_market,Expanded (New),-0.00106,-0.00149
+target_shortage,dwelling_owned,Expanded (New),-0.002,-0.00014
+target_shortage,credit_any_loan,Expanded (New),-0.0025,-0.00195

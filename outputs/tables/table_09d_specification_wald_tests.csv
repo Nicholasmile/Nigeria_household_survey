@@ -1,0 +1,6 @@
+Outcome,N_obs,N_HHs,Max_Beta_Diff_TWFE_vs_CRE,Mundlak_Wald_Stat,df,p_value,Reject_Standard_RE
+log_real_welfare_pc,19770,7385,1.60e-02,855.07,16,1.1104e-171,Yes (p < 0.001)
+food_shortage_12m,19767,7386,1.74e-02,73.24,16,2.6824e-09,Yes (p < 0.001)
+meals_adults_day,19721,7384,1.69e-02,78.90,16,2.6259e-10,Yes (p < 0.001)
+fies_raw_score,9951,4389,8.25e-02,203.29,16,1.7161e-34,Yes (p < 0.001)
+rcsi_score,11022,4253,5.33e-02,137.14,16,2.6079e-21,Yes (p < 0.001)

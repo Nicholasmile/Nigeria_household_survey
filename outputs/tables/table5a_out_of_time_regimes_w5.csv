@@ -1,0 +1,7 @@
+Targeting_Regime,Algorithm,W5_ROC_AUC,W5_PR_AUC,Capture_Top20_Pct,Inclusion_Err_Top20_Pct,Exclusion_Err_Top20_Pct
+1. Static PMT / Assets Only,Logistic (OHE),0.643,0.7013,26.1,24.2,73.9
+1. Static PMT / Assets Only,Random Forest,0.6509,0.7225,26.6,22.6,73.4
+2. Shock-Augmented ML,Logistic (OHE),0.7046,0.7511,27.8,19.2,72.2
+2. Shock-Augmented ML,Random Forest,0.6754,0.7388,27.1,21.2,72.9
+3. Panel-History + Shocks ML,Logistic (OHE),0.7153,0.7604,28.1,18.3,71.9
+3. Panel-History + Shocks ML,Random Forest,0.6828,0.7429,27.6,19.8,72.4

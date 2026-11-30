@@ -1,0 +1,519 @@
+relative_folder,filename,extension,size_kb
+wave1_2010_11,cons_agg_wave1_visit1.csv,.csv,2136.5
+wave1_2010_11,cons_agg_wave1_visit2.csv,.csv,2145.5
+wave1_2010_11\Geodata,nga_householdgeovariables_y1.csv,.csv,979.4
+wave1_2010_11\Geodata,nga_plotgeovariables_y1.csv,.csv,208.5
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta10_harvestw1.csv,.csv,196.4
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta1_harvestw1.csv,.csv,608.6
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta2_harvestw1.csv,.csv,416.9
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta3_harvestw1.csv,.csv,1276.1
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta41_harvestw1.csv,.csv,247.3
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta42_harvestw1.csv,.csv,409.3
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta5a_harvestw1.csv,.csv,25.8
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta5b_harvestw1.csv,.csv,16.8
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta6_harvestw1.csv,.csv,462.3
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta7_harvestw1.csv,.csv,60.3
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta8_harvestw1.csv,.csv,11.9
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta9a1_harvestw1.csv,.csv,4.5
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta9a2_harvestw1.csv,.csv,5.9
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta9b1_harvestw1.csv,.csv,1.3
+wave1_2010_11\Post Harvest Wave 1\Agriculture,secta9b2_harvestw1.csv,.csv,1.0
+wave1_2010_11\Post Harvest Wave 1\Agriculture,sectaa_harvestw1.csv,.csv,57.4
+wave1_2010_11\Post Harvest Wave 1\Community,sectc1_harvestw1.csv,.csv,82.7
+wave1_2010_11\Post Harvest Wave 1\Community,sectc2_harvestw1.csv,.csv,361.2
+wave1_2010_11\Post Harvest Wave 1\Community,sectc3_harvestw1.csv,.csv,202.8
+wave1_2010_11\Post Harvest Wave 1\Community,sectc4_harvestw1.csv,.csv,74.0
+wave1_2010_11\Post Harvest Wave 1\Community,sectc5_harvestw1.csv,.csv,352.2
+wave1_2010_11\Post Harvest Wave 1\Community,sectc6_harvestw1.csv,.csv,90.2
+wave1_2010_11\Post Harvest Wave 1\Community,sectc7_harvestw1.csv,.csv,298.0
+wave1_2010_11\Post Harvest Wave 1\Community,sectc8_harvestw1.csv,.csv,1157.3
+wave1_2010_11\Post Harvest Wave 1\Community,sectc_harvestw1.csv,.csv,16.0
+wave1_2010_11\Post Harvest Wave 1\Household,sect10a_harvestw1.csv,.csv,301.9
+wave1_2010_11\Post Harvest Wave 1\Household,sect10b_harvestw1.csv,.csv,3769.4
+wave1_2010_11\Post Harvest Wave 1\Household,sect10c_harvestw1.csv,.csv,1422.7
+wave1_2010_11\Post Harvest Wave 1\Household,sect10ca_harvestw1.csv,.csv,119.8
+wave1_2010_11\Post Harvest Wave 1\Household,sect10cb_harvestw1.csv,.csv,70.3
+wave1_2010_11\Post Harvest Wave 1\Household,sect11a_harvestw1.csv,.csv,184.1
+wave1_2010_11\Post Harvest Wave 1\Household,sect11b_harvestw1.csv,.csv,751.2
+wave1_2010_11\Post Harvest Wave 1\Household,sect11c_harvestw1.csv,.csv,756.9
+wave1_2010_11\Post Harvest Wave 1\Household,sect11d_harvestw1.csv,.csv,44.9
+wave1_2010_11\Post Harvest Wave 1\Household,sect11e_harvestw1.csv,.csv,5.3
+wave1_2010_11\Post Harvest Wave 1\Household,sect12_harvestw1.csv,.csv,301.6
+wave1_2010_11\Post Harvest Wave 1\Household,sect13_harvestw1.csv,.csv,171.7
+wave1_2010_11\Post Harvest Wave 1\Household,sect14_harvestw1.csv,.csv,4.5
+wave1_2010_11\Post Harvest Wave 1\Household,sect15a_harvestw1.csv,.csv,125.2
+wave1_2010_11\Post Harvest Wave 1\Household,sect15b1_harvestw1.csv,.csv,119.9
+wave1_2010_11\Post Harvest Wave 1\Household,sect15b_harvestw1.csv,.csv,9.0
+wave1_2010_11\Post Harvest Wave 1\Household,sect1_harvestw1.csv,.csv,2916.7
+wave1_2010_11\Post Harvest Wave 1\Household,sect2a_harvestw1.csv,.csv,1377.5
+wave1_2010_11\Post Harvest Wave 1\Household,sect2b_harvestw1.csv,.csv,1486.2
+wave1_2010_11\Post Harvest Wave 1\Household,sect3a_harvestw1.csv,.csv,2359.5
+wave1_2010_11\Post Harvest Wave 1\Household,sect3b_harvestw1.csv,.csv,1085.0
+wave1_2010_11\Post Harvest Wave 1\Household,sect4a_harvestw1.csv,.csv,3506.9
+wave1_2010_11\Post Harvest Wave 1\Household,sect4b_harvestw1.csv,.csv,1033.4
+wave1_2010_11\Post Harvest Wave 1\Household,sect5_harvestw1.csv,.csv,1490.3
+wave1_2010_11\Post Harvest Wave 1\Household,sect6_harvestw1.csv,.csv,766.0
+wave1_2010_11\Post Harvest Wave 1\Household,sect7_harvestw1.csv,.csv,1876.8
+wave1_2010_11\Post Harvest Wave 1\Household,sect8_harvestw1.csv,.csv,649.3
+wave1_2010_11\Post Harvest Wave 1\Household,sect9_harvestw1.csv,.csv,567.1
+wave1_2010_11\Post Harvest Wave 1\Household,secta_harvestw1.csv,.csv,578.2
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11a1_plantingw1.csv,.csv,258.6
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11a_plantingw1.csv,.csv,88.1
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11b_plantingw1.csv,.csv,465.9
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11c_plantingw1.csv,.csv,615.8
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11d_plantingw1.csv,.csv,425.2
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11e_plantingw1.csv,.csv,1264.3
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11f_plantingw1.csv,.csv,656.3
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11g_plantingw1.csv,.csv,66.0
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11h_plantingw1.csv,.csv,1125.4
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11i_plantingw1.csv,.csv,437.4
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11j_plantingw1.csv,.csv,79.6
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11k_plantingw1.csv,.csv,19.2
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11l1_plantingw1.csv,.csv,36.0
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect11l2_plantingw1.csv,.csv,35.0
+wave1_2010_11\Post Planting Wave 1\Agriculture,sect12_plantingw1.csv,.csv,237.2
+wave1_2010_11\Post Planting Wave 1\Community,sectc1_plantingw1.csv,.csv,85.2
+wave1_2010_11\Post Planting Wave 1\Community,sectc2_plantingw1.csv,.csv,717.3
+wave1_2010_11\Post Planting Wave 1\Community,sectc3a_plantingw1.csv,.csv,8.7
+wave1_2010_11\Post Planting Wave 1\Community,sectc3b_plantingw1.csv,.csv,133.4
+wave1_2010_11\Post Planting Wave 1\Community,sectc3c_plantingw1.csv,.csv,57.5
+wave1_2010_11\Post Planting Wave 1\Community,sectc4a_plantingw1.csv,.csv,60.6
+wave1_2010_11\Post Planting Wave 1\Community,sectc4b_plantingw1.csv,.csv,69.1
+wave1_2010_11\Post Planting Wave 1\Community,sectc_plantingw1.csv,.csv,9.7
+wave1_2010_11\Post Planting Wave 1\Household,sect10_plantingw1.csv,.csv,20.5
+wave1_2010_11\Post Planting Wave 1\Household,sect1_plantingw1.csv,.csv,1938.1
+wave1_2010_11\Post Planting Wave 1\Household,sect2_plantingw1.csv,.csv,1643.0
+wave1_2010_11\Post Planting Wave 1\Household,sect3_plantingw1.csv,.csv,2115.7
+wave1_2010_11\Post Planting Wave 1\Household,sect4_plantingw1.csv,.csv,1266.5
+wave1_2010_11\Post Planting Wave 1\Household,sect5_plantingw1.csv,.csv,1124.8
+wave1_2010_11\Post Planting Wave 1\Household,sect5b_plantingw1.csv,.csv,2143.8
+wave1_2010_11\Post Planting Wave 1\Household,sect6_plantingw1.csv,.csv,493.0
+wave1_2010_11\Post Planting Wave 1\Household,sect7a_plantingw1.csv,.csv,279.6
+wave1_2010_11\Post Planting Wave 1\Household,sect7b_plantingw1.csv,.csv,4235.9
+wave1_2010_11\Post Planting Wave 1\Household,sect81_plantingw1.csv,.csv,196.8
+wave1_2010_11\Post Planting Wave 1\Household,sect82_plantingw1.csv,.csv,826.4
+wave1_2010_11\Post Planting Wave 1\Household,sect83_plantingw1.csv,.csv,763.6
+wave1_2010_11\Post Planting Wave 1\Household,sect84_plantingw1.csv,.csv,79.1
+wave1_2010_11\Post Planting Wave 1\Household,sect85_plantingw1.csv,.csv,5.9
+wave1_2010_11\Post Planting Wave 1\Household,sect9_plantingw1.csv,.csv,305.2
+wave1_2010_11\Post Planting Wave 1\Household,secta_plantingw1.csv,.csv,612.1
+wave1_2010_11,w1agnsconversion.csv,.csv,51.2
+wave2_2012_13,cons_agg_wave2_visit1.csv,.csv,1984.4
+wave2_2012_13,cons_agg_wave2_visit2.csv,.csv,2141.6
+wave2_2012_13,food_conv_w2ph.csv,.csv,6.3
+wave2_2012_13,food_conv_w2pp.csv,.csv,5.8
+wave2_2012_13\Geodata Wave 2,nga_householdgeovars_y2.csv,.csv,959.3
+wave2_2012_13\Geodata Wave 2,nga_plotgeovariables_y2.csv,.csv,223.3
+wave2_2012_13,HHTrack.csv,.csv,754.9
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta10_harvestw2.csv,.csv,200.8
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta1_harvestw2.csv,.csv,596.9
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta2_harvestw2.csv,.csv,473.3
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta3_harvestw2.csv,.csv,1196.8
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta41_harvestw2.csv,.csv,3094.0
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta42_harvestw2.csv,.csv,537.5
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta5a_harvestw2.csv,.csv,2083.2
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta5b_harvestw2.csv,.csv,15.0
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta6_harvestw2.csv,.csv,5145.7
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta7_harvestw2.csv,.csv,1083.2
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta8_harvestw2.csv,.csv,951.7
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta9a1_harvestw2.csv,.csv,81.2
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta9a2_harvestw2.csv,.csv,41.5
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta9b1_harvestw2.csv,.csv,2.0
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta9b2_harvestw2.csv,.csv,16.2
+wave2_2012_13\Post Harvest Wave 2\Agriculture,secta9b3_harvestw2.csv,.csv,3.5
+wave2_2012_13\Post Harvest Wave 2\Agriculture,sectaa_harvestw2.csv,.csv,111.4
+wave2_2012_13\Post Harvest Wave 2\Community,sectc1_harvestw2.csv,.csv,116.1
+wave2_2012_13\Post Harvest Wave 2\Community,sectc2_harvestw2.csv,.csv,328.4
+wave2_2012_13\Post Harvest Wave 2\Community,sectc3_harvestw2.csv,.csv,186.3
+wave2_2012_13\Post Harvest Wave 2\Community,sectc4_harvestw2.csv,.csv,59.8
+wave2_2012_13\Post Harvest Wave 2\Community,sectc5_harvestw2.csv,.csv,372.4
+wave2_2012_13\Post Harvest Wave 2\Community,sectc6_harvestw2.csv,.csv,85.2
+wave2_2012_13\Post Harvest Wave 2\Community,sectc7_harvestw2.csv,.csv,247.0
+wave2_2012_13\Post Harvest Wave 2\Community,sectc8_harvestw2.csv,.csv,1136.7
+wave2_2012_13\Post Harvest Wave 2\Community,sectc_harvestw2.csv,.csv,18.8
+wave2_2012_13\Post Harvest Wave 2\Household,sect10a_harvestw2.csv,.csv,2246.2
+wave2_2012_13\Post Harvest Wave 2\Household,sect10b_harvestw2-DESKTOP-HGF6IST.csv,.csv,29824.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect10c_harvestw2.csv,.csv,3165.9
+wave2_2012_13\Post Harvest Wave 2\Household,sect10ca_harvestw2.csv,.csv,128.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect10cb_harvestw2.csv,.csv,304.1
+wave2_2012_13\Post Harvest Wave 2\Household,sect11a_harvestw2.csv,.csv,1055.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect11b_harvestw2.csv,.csv,7548.0
+wave2_2012_13\Post Harvest Wave 2\Household,sect11c_harvestw2.csv,.csv,8170.3
+wave2_2012_13\Post Harvest Wave 2\Household,sect11d_harvestw2.csv,.csv,4395.1
+wave2_2012_13\Post Harvest Wave 2\Household,sect11e_harvestw2.csv,.csv,561.7
+wave2_2012_13\Post Harvest Wave 2\Household,sect12_harvestw2.csv,.csv,308.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect13_harvestw2.csv,.csv,209.2
+wave2_2012_13\Post Harvest Wave 2\Household,sect14_harvestw2.csv,.csv,4569.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect15a_harvestw2.csv,.csv,7762.8
+wave2_2012_13\Post Harvest Wave 2\Household,sect15b1_harvestw2.csv,.csv,128.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect15b2_harvestw2.csv,.csv,15.5
+wave2_2012_13\Post Harvest Wave 2\Household,sect1_harvestw2.csv,.csv,2926.3
+wave2_2012_13\Post Harvest Wave 2\Household,sect2a_harvestw2.csv,.csv,1850.9
+wave2_2012_13\Post Harvest Wave 2\Household,sect2b_harvestw2.csv,.csv,1744.0
+wave2_2012_13\Post Harvest Wave 2\Household,sect3a_harvestw2.csv,.csv,3279.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect3b_harvestw2.csv,.csv,1966.9
+wave2_2012_13\Post Harvest Wave 2\Household,sect4a_harvestw2.csv,.csv,3524.6
+wave2_2012_13\Post Harvest Wave 2\Household,sect4b_harvestw2.csv,.csv,1729.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect5_harvestw2.csv,.csv,2180.4
+wave2_2012_13\Post Harvest Wave 2\Household,sect6_harvestw2.csv,.csv,1185.0
+wave2_2012_13\Post Harvest Wave 2\Household,sect7_harvestw2.csv,.csv,9526.7
+wave2_2012_13\Post Harvest Wave 2\Household,sect8_harvestw2.csv,.csv,644.6
+wave2_2012_13\Post Harvest Wave 2\Household,sect9_harvestw2.csv,.csv,932.3
+wave2_2012_13\Post Harvest Wave 2\Household,secta_harvestw2.csv,.csv,590.2
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11a1_plantingw2.csv,.csv,290.2
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11a_plantingw2.csv,.csv,89.3
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11b1_plantingw2.csv,.csv,695.1
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11b2_plantingw2.csv,.csv,334.5
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11c1_plantingw2.csv,.csv,380.5
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11c2_plantingw2.csv,.csv,613.2
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11d_plantingw2.csv,.csv,466.0
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11e_plantingw2.csv,.csv,1271.4
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11f_plantingw2.csv,.csv,913.7
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11g_plantingw2.csv,.csv,109.8
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11h_plantingw2.csv,.csv,1162.0
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11i_plantingw2.csv,.csv,5420.8
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11j_plantingw2.csv,.csv,1535.7
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11k_plantingw2.csv,.csv,1313.5
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11l1_plantingw2.csv,.csv,1797.4
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect11l2_plantingw2.csv,.csv,2590.8
+wave2_2012_13\Post Planting Wave 2\Agriculture,sect12_plantingw2.csv,.csv,252.5
+wave2_2012_13\Post Planting Wave 2\Agriculture,secta_plantingw2.csv,.csv,100.0
+wave2_2012_13\Post Planting Wave 2\Community,sectc1_plantingw2.csv,.csv,114.5
+wave2_2012_13\Post Planting Wave 2\Community,sectc2_plantingw2.csv,.csv,588.6
+wave2_2012_13\Post Planting Wave 2\Community,sectc3a_plantingw2.csv,.csv,9.2
+wave2_2012_13\Post Planting Wave 2\Community,sectc3b_plantingw2.csv,.csv,114.1
+wave2_2012_13\Post Planting Wave 2\Community,sectc3c_plantingw2.csv,.csv,37.6
+wave2_2012_13\Post Planting Wave 2\Community,sectc4a_plantingw2.csv,.csv,96.3
+wave2_2012_13\Post Planting Wave 2\Community,sectc4b_plantingw2.csv,.csv,81.7
+wave2_2012_13\Post Planting Wave 2\Community,sectc_plantingw2.csv,.csv,25.6
+wave2_2012_13\Post Planting Wave 2\Household,sect10_plantingw2.csv,.csv,206.5
+wave2_2012_13\Post Planting Wave 2\Household,sect1_plantingw2.csv,.csv,2959.3
+wave2_2012_13\Post Planting Wave 2\Household,sect2_plantingw2.csv,.csv,2154.5
+wave2_2012_13\Post Planting Wave 2\Household,sect3a_plantingw2.csv,.csv,2973.3
+wave2_2012_13\Post Planting Wave 2\Household,sect3b_plantingw2.csv,.csv,472.8
+wave2_2012_13\Post Planting Wave 2\Household,sect3c_plantingw2.csv,.csv,363.5
+wave2_2012_13\Post Planting Wave 2\Household,sect3d_plantingw2.csv,.csv,590.5
+wave2_2012_13\Post Planting Wave 2\Household,sect3e_plantingw2.csv,.csv,538.3
+wave2_2012_13\Post Planting Wave 2\Household,sect4a_plantingw2.csv,.csv,1204.2
+wave2_2012_13\Post Planting Wave 2\Household,sect4b_plantingw2.csv,.csv,1293.6
+wave2_2012_13\Post Planting Wave 2\Household,sect5a_plantingw2.csv,.csv,7351.7
+wave2_2012_13\Post Planting Wave 2\Household,sect5b_plantingw2.csv,.csv,2150.2
+wave2_2012_13\Post Planting Wave 2\Household,sect6_plantingw2.csv,.csv,770.6
+wave2_2012_13\Post Planting Wave 2\Household,sect7a_plantingw2.csv,.csv,2204.8
+wave2_2012_13\Post Planting Wave 2\Household,sect7b_plantingw2-DESKTOP-HGF6IST.csv,.csv,27128.3
+wave2_2012_13\Post Planting Wave 2\Household,sect8a_plantingw2.csv,.csv,1035.0
+wave2_2012_13\Post Planting Wave 2\Household,sect8b_plantingw2.csv,.csv,7400.6
+wave2_2012_13\Post Planting Wave 2\Household,sect8c_plantingw2.csv,.csv,8007.6
+wave2_2012_13\Post Planting Wave 2\Household,sect8d_plantingw2.csv,.csv,4312.8
+wave2_2012_13\Post Planting Wave 2\Household,sect8e_plantingw2.csv,.csv,550.8
+wave2_2012_13\Post Planting Wave 2\Household,sect9_plantingw2.csv,.csv,303.8
+wave2_2012_13\Post Planting Wave 2\Household,secta_plantingw2.csv,.csv,629.4
+wave2_2012_13,ptrack.csv,.csv,1050.2
+wave2_2012_13,w2agnsconversion.csv,.csv,57.2
+wave3_2015_16,ag_conv_w3.csv,.csv,98.2
+wave3_2015_16,cons_agg_wave3_visit1.csv,.csv,2224.8
+wave3_2015_16,cons_agg_wave3_visit2.csv,.csv,2172.2
+wave3_2015_16,food_conv_w3.csv,.csv,143.9
+wave3_2015_16,HHTrack.csv,.csv,1253.8
+wave3_2015_16,nga_householdgeovars_y3.csv,.csv,901.7
+wave3_2015_16,nga_plotgeovariables_y3.csv,.csv,226.0
+wave3_2015_16,ptrack.csv,.csv,1551.4
+wave3_2015_16,sect10a_harvestw3.csv,.csv,2029.1
+wave3_2015_16,sect10b_harvestw3-DESKTOP-HGF6IST.csv,.csv,33094.4
+wave3_2015_16,sect10c_harvestw3.csv,.csv,2521.8
+wave3_2015_16,sect10ca_harvestw3.csv,.csv,113.8
+wave3_2015_16,sect10cb_harvestw3.csv,.csv,372.0
+wave3_2015_16,sect11_plantingw3.csv,.csv,660.5
+wave3_2015_16,sect11a1_plantingw3.csv,.csv,289.8
+wave3_2015_16,sect11a_harvestw3.csv,.csv,911.1
+wave3_2015_16,sect11a_plantingw3.csv,.csv,120.2
+wave3_2015_16,sect11b1_plantingw3.csv,.csv,795.0
+wave3_2015_16,sect11b_harvestw3.csv,.csv,6703.5
+wave3_2015_16,sect11c1_plantingw3.csv,.csv,418.2
+wave3_2015_16,sect11c_harvestw3.csv,.csv,10225.5
+wave3_2015_16,sect11d_harvestw3.csv,.csv,4052.9
+wave3_2015_16,sect11e_harvestw3.csv,.csv,519.3
+wave3_2015_16,sect11e_plantingw3.csv,.csv,1226.1
+wave3_2015_16,sect11f_plantingw3.csv,.csv,995.3
+wave3_2015_16,sect11i_plantingw3.csv,.csv,5377.5
+wave3_2015_16,sect11j_plantingw3.csv,.csv,1405.4
+wave3_2015_16,sect11k_plantingw3.csv,.csv,1251.3
+wave3_2015_16,sect11l1_plantingw3.csv,.csv,1752.6
+wave3_2015_16,sect11l2_plantingw3.csv,.csv,2371.4
+wave3_2015_16,sect12_harvestw3.csv,.csv,296.9
+wave3_2015_16,sect12_plantingw3.csv,.csv,163.0
+wave3_2015_16,sect13_harvestw3.csv,.csv,192.4
+wave3_2015_16,sect14_harvestw3.csv,.csv,4681.5
+wave3_2015_16,sect15a_harvestw3.csv,.csv,7374.1
+wave3_2015_16,sect15b1_harvestw3.csv,.csv,113.8
+wave3_2015_16,sect15b2_harvestw3.csv,.csv,32.4
+wave3_2015_16,sect15c_harvestw3.csv,.csv,5084.6
+wave3_2015_16,sect1_harvestw3.csv,.csv,3151.4
+wave3_2015_16,sect1_plantingw3.csv,.csv,2744.0
+wave3_2015_16,sect2_harvestw3.csv,.csv,2084.0
+wave3_2015_16,sect3_harvestw3.csv,.csv,3092.5
+wave3_2015_16,sect3_plantingw3.csv,.csv,2772.3
+wave3_2015_16,sect4a_harvestw3.csv,.csv,2657.7
+wave3_2015_16,sect4a_plantingw3.csv,.csv,1394.0
+wave3_2015_16,sect4b_harvestw3.csv,.csv,1905.5
+wave3_2015_16,sect4b_plantingw3.csv,.csv,1357.1
+wave3_2015_16,sect4c1_plantingw3.csv,.csv,114.4
+wave3_2015_16,sect4c2_plantingw3.csv,.csv,58.7
+wave3_2015_16,sect4c3_plantingw3.csv,.csv,188.1
+wave3_2015_16,sect5_plantingw3.csv,.csv,9551.7
+wave3_2015_16,sect6_harvestw3.csv,.csv,989.6
+wave3_2015_16,sect6a_harvestw3.csv,.csv,234.7
+wave3_2015_16,sect6b_harvestw3.csv,.csv,2931.6
+wave3_2015_16,sect7a_plantingw3.csv,.csv,2032.9
+wave3_2015_16,sect7b_plantingw3.csv,.csv,33255.4
+wave3_2015_16,sect8a_plantingw3.csv,.csv,915.0
+wave3_2015_16,sect8b_plantingw3.csv,.csv,6730.9
+wave3_2015_16,sect8c_plantingw3.csv,.csv,10265.5
+wave3_2015_16,sect9_harvestw3.csv,.csv,1257.2
+wave3_2015_16,sect9_plantingw3.csv,.csv,301.3
+wave3_2015_16,sect9b_harvestw3.csv,.csv,155.0
+wave3_2015_16,sect9b_plantingw3.csv,.csv,207.5
+wave3_2015_16,secta10_harvestw3.csv,.csv,176.2
+wave3_2015_16,secta11c2_harvestw3.csv,.csv,630.4
+wave3_2015_16,secta11d_harvestw3.csv,.csv,577.7
+wave3_2015_16,secta1_harvestw3.csv,.csv,438.2
+wave3_2015_16,secta2_harvestw3.csv,.csv,1014.4
+wave3_2015_16,secta3i_harvestw3.csv,.csv,1009.1
+wave3_2015_16,secta3ii_harvestw3.csv,.csv,975.0
+wave3_2015_16,secta4_harvestw3.csv,.csv,4202.4
+wave3_2015_16,secta5a_harvestw3.csv,.csv,1836.7
+wave3_2015_16,secta5b_harvestw3.csv,.csv,35.9
+wave3_2015_16,secta8_harvestw3.csv,.csv,1256.2
+wave3_2015_16,secta9a1_harvestw3.csv,.csv,72.0
+wave3_2015_16,secta9a2_harvestw3.csv,.csv,25.4
+wave3_2015_16,secta9b1_harvestw3.csv,.csv,1.2
+wave3_2015_16,secta9b2_harvestw3.csv,.csv,16.1
+wave3_2015_16,secta9b3_harvestw3.csv,.csv,2.9
+wave3_2015_16,secta_harvestw3.csv,.csv,675.3
+wave3_2015_16,secta_plantingw3.csv,.csv,598.8
+wave3_2015_16,sectaa_harvestw3.csv,.csv,517.8
+wave3_2015_16,sectaa_plantingw3.csv,.csv,488.6
+wave3_2015_16,sectc1_harvestw3.csv,.csv,101.3
+wave3_2015_16,sectc1_plantingw3.csv,.csv,99.0
+wave3_2015_16,sectc2_harvestw3.csv,.csv,377.9
+wave3_2015_16,sectc2a_plantingw3.csv,.csv,805.2
+wave3_2015_16,sectc2b_plantingw3.csv,.csv,291.8
+wave3_2015_16,sectc3_harvestw3.csv,.csv,227.9
+wave3_2015_16,sectc3a_plantingw3.csv,.csv,9.2
+wave3_2015_16,sectc3b_plantingw3.csv,.csv,221.3
+wave3_2015_16,sectc4_harvestw3.csv,.csv,79.9
+wave3_2015_16,sectc4a_plantingw3.csv,.csv,93.9
+wave3_2015_16,sectc4b_plantingw3.csv,.csv,81.5
+wave3_2015_16,sectc5_harvestw3.csv,.csv,369.4
+wave3_2015_16,sectc6_harvestw3.csv,.csv,105.4
+wave3_2015_16,sectc6a1_harvestw3.csv,.csv,284.1
+wave3_2015_16,sectc6a2_harvestw3.csv,.csv,26.5
+wave3_2015_16,sectc6a3_harvestw3.csv,.csv,32.6
+wave3_2015_16,sectc7_harvestw3.csv,.csv,367.7
+wave3_2015_16,sectc8a_harvestw3.csv,.csv,842.4
+wave3_2015_16,sectc8b_harvestw3.csv,.csv,258.4
+wave3_2015_16,sectc_harvestw3.csv,.csv,29.1
+wave3_2015_16,sectc_plantingw3.csv,.csv,20.4
+wave4_2018_19,aux_harvestw4.csv,.csv,4496.4
+wave4_2018_19,aux_plantingw4.csv,.csv,4101.7
+wave4_2018_19,nga_householdgeovars_y4.csv,.csv,814.7
+wave4_2018_19,nga_plotgeovariables_y4.csv,.csv,238.5
+wave4_2018_19,sect10a_harvestw4.csv,.csv,1271.9
+wave4_2018_19,sect10b_harvestw4.csv,.csv,28835.6
+wave4_2018_19,sect10c_harvestw4.csv,.csv,1469.7
+wave4_2018_19,sect11_plantingw4.csv,.csv,880.7
+wave4_2018_19,sect11a1_plantingw4.csv,.csv,529.0
+wave4_2018_19,sect11a_harvestw4.csv,.csv,753.9
+wave4_2018_19,sect11a_plantingw4.csv,.csv,155.1
+wave4_2018_19,sect11b1_plantingw4.csv,.csv,3125.4
+wave4_2018_19,sect11b1q10_plantingw4.csv,.csv,37.8
+wave4_2018_19,sect11b_harvestw4.csv,.csv,4500.7
+wave4_2018_19,sect11c1a_plantingw4.csv,.csv,1866.1
+wave4_2018_19,sect11c1b_plantingw4.csv,.csv,610.7
+wave4_2018_19,sect11c_harvestw4.csv,.csv,6162.9
+wave4_2018_19,sect11d_harvestw4.csv,.csv,2516.7
+wave4_2018_19,sect11e1_plantingw4.csv,.csv,786.8
+wave4_2018_19,sect11e2_plantingw4.csv,.csv,92.3
+wave4_2018_19,sect11f_plantingw4.csv,.csv,1416.0
+wave4_2018_19,sect11i_plantingw4.csv,.csv,4698.2
+wave4_2018_19,sect11j_plantingw4.csv,.csv,372.3
+wave4_2018_19,sect11k1_plantingw4.csv,.csv,117.1
+wave4_2018_19,sect11k2_plantingw4.csv,.csv,125.4
+wave4_2018_19,sect11k3_plantingw4.csv,.csv,73.1
+wave4_2018_19,sect11l1_plantingw4.csv,.csv,1309.8
+wave4_2018_19,sect11l2_plantingw4.csv,.csv,2157.3
+wave4_2018_19,sect12_harvestw4.csv,.csv,375.1
+wave4_2018_19,sect13_harvestw4.csv,.csv,691.5
+wave4_2018_19,sect14a_harvestw4.csv,.csv,171.7
+wave4_2018_19,sect14b_harvestw4.csv,.csv,485.3
+wave4_2018_19,sect15a_harvestw4.csv,.csv,4189.0
+wave4_2018_19,sect1_harvestw4.csv,.csv,2741.5
+wave4_2018_19,sect1_plantingw4.csv,.csv,2684.1
+wave4_2018_19,sect2_harvestw4.csv,.csv,2621.8
+wave4_2018_19,sect3_plantingw4.csv,.csv,4518.3
+wave4_2018_19,sect3a_harvestw4.csv,.csv,4146.3
+wave4_2018_19,sect3b_harvestw4.csv,.csv,157.5
+wave4_2018_19,sect3b_plantingw4.csv,.csv,1766.0
+wave4_2018_19,sect3q38_plantingw4.csv,.csv,154.8
+wave4_2018_19,sect4a1_plantingw4.csv,.csv,1984.3
+wave4_2018_19,sect4a2_plantingw4.csv,.csv,235.3
+wave4_2018_19,sect4a_harvestw4.csv,.csv,2933.0
+wave4_2018_19,sect4b_plantingw4.csv,.csv,1152.1
+wave4_2018_19,sect4c1_plantingw4.csv,.csv,125.0
+wave4_2018_19,sect4c2_plantingw4.csv,.csv,74.0
+wave4_2018_19,sect4c3_plantingw4.csv,.csv,134.1
+wave4_2018_19,sect5_plantingw4.csv,.csv,8237.9
+wave4_2018_19,sect6_harvestw4.csv,.csv,1755.6
+wave4_2018_19,sect7a_plantingw4.csv,.csv,1294.5
+wave4_2018_19,sect7b_plantingw4.csv,.csv,29077.4
+wave4_2018_19,sect8a_plantingw4.csv,.csv,766.0
+wave4_2018_19,sect8b_plantingw4.csv,.csv,4575.5
+wave4_2018_19,sect8c_plantingw4.csv,.csv,6262.1
+wave4_2018_19,sect9_plantingw4.csv,.csv,455.3
+wave4_2018_19,sect9a_harvestw4.csv,.csv,210.6
+wave4_2018_19,sect9b_harvestw4.csv,.csv,718.5
+wave4_2018_19,sect9c_harvestw4.csv,.csv,301.6
+wave4_2018_19,sect9d_harvestw4.csv,.csv,197.8
+wave4_2018_19,secta11c2_harvestw4.csv,.csv,603.7
+wave4_2018_19,secta11c3_harvestw4.csv,.csv,300.3
+wave4_2018_19,secta11c3q12_harvestw4.csv,.csv,124.3
+wave4_2018_19,secta1_harvestw4.csv,.csv,710.6
+wave4_2018_19,secta2a_harvestw4.csv,.csv,699.0
+wave4_2018_19,secta2b_harvestw4.csv,.csv,490.6
+wave4_2018_19,secta3i_harvestw4.csv,.csv,1247.5
+wave4_2018_19,secta3ii_harvestw4.csv,.csv,1001.9
+wave4_2018_19,secta3iii_harvestw4.csv,.csv,71.1
+wave4_2018_19,secta4_harvestw4.csv,.csv,2281.0
+wave4_2018_19,secta5b_harvestw4.csv,.csv,2222.5
+wave4_2018_19,secta9a_harvestw4.csv,.csv,13.9
+wave4_2018_19,secta_harvestw4.csv,.csv,564.5
+wave4_2018_19,secta_plantingw4.csv,.csv,656.7
+wave4_2018_19,sectaa_harvestw4.csv,.csv,425.7
+wave4_2018_19,sectaphl1_harvestw4.csv,.csv,517.9
+wave4_2018_19,sectaphl2_harvestw4.csv,.csv,770.7
+wave4_2018_19,sectc1_harvestw4.csv,.csv,139.0
+wave4_2018_19,sectc1_plantingw4.csv,.csv,146.3
+wave4_2018_19,sectc2_harvestw4.csv,.csv,504.3
+wave4_2018_19,sectc2_plantingw4.csv,.csv,2454.6
+wave4_2018_19,sectc3_harvestw4.csv,.csv,339.2
+wave4_2018_19,sectc3a_plantingw4.csv,.csv,19.5
+wave4_2018_19,sectc3b_plantingw4.csv,.csv,234.9
+wave4_2018_19,sectc4_harvestw4.csv,.csv,162.0
+wave4_2018_19,sectc4a_plantingw4.csv,.csv,123.3
+wave4_2018_19,sectc4b_plantingw4.csv,.csv,25.9
+wave4_2018_19,sectc4c_plantingw4.csv,.csv,100.8
+wave4_2018_19,sectc5_harvestw4.csv,.csv,509.9
+wave4_2018_19,sectc6_harvestw4.csv,.csv,395.7
+wave4_2018_19,sectc7_harvestw4.csv,.csv,400.4
+wave4_2018_19,sectc8_harvestw4.csv,.csv,2268.0
+wave4_2018_19,sectc9a_harvestw4.csv,.csv,38.2
+wave4_2018_19,sectc9b_harvestw4.csv,.csv,215.7
+wave4_2018_19,sectc_harvestw4.csv,.csv,23.0
+wave4_2018_19,sectc_plantingw4.csv,.csv,33.6
+wave4_2018_19,wave4_consumption.dta.csv,.csv,2886.2
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta11c2_harvestw5.csv,.csv,1537.3
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta11c3_harvestw5.csv,.csv,582.5
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta11c3q12_harvestw5.csv,.csv,287.0
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta12_harvestw5.csv,.csv,785.7
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta1_harvestw5.csv,.csv,2530.2
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta2a_harvestw5.csv,.csv,3080.6
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta2b_harvestw5.csv,.csv,488.1
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta3i_harvestw5.csv,.csv,2393.7
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta3ii_harvestw5.csv,.csv,1672.1
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta3iii_harvestw5.csv,.csv,82.8
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta4_harvestw5.csv,.csv,3121.5
+wave5_2023_24\Post Harvest Wave 5\Agriculture,secta5b_harvestw5.csv,.csv,4659.0
+wave5_2023_24\Post Harvest Wave 5\Agriculture,sectaa_harvestw5.csv,.csv,572.7
+wave5_2023_24\Post Harvest Wave 5\Agriculture,sectaphl1_harvestw5.csv,.csv,4084.0
+wave5_2023_24\Post Harvest Wave 5\Agriculture,sectaphl2_harvestw5.csv,.csv,1182.7
+wave5_2023_24\Post Harvest Wave 5\Community,sectc1_harvestw5.csv,.csv,420.3
+wave5_2023_24\Post Harvest Wave 5\Community,sectc2a_harvestw5.csv,.csv,52.8
+wave5_2023_24\Post Harvest Wave 5\Community,sectc2b_harvestw5.csv,.csv,656.3
+wave5_2023_24\Post Harvest Wave 5\Community,sectc3_harvestw5.csv,.csv,137.5
+wave5_2023_24\Post Harvest Wave 5\Community,sectc4_harvestw5.csv,.csv,1832.5
+wave5_2023_24\Post Harvest Wave 5\Community,sectc5_harvestw5.csv,.csv,1113.8
+wave5_2023_24\Post Harvest Wave 5\Community,sectc6_harvestw5.csv,.csv,1092.3
+wave5_2023_24\Post Harvest Wave 5\Community,sectc6b_harvestw5.csv,.csv,688.9
+wave5_2023_24\Post Harvest Wave 5\Community,sectc8_harvestw5.csv,.csv,6707.2
+wave5_2023_24\Post Harvest Wave 5\Community,sectc_harvestw5.csv,.csv,51.2
+wave5_2023_24\Post Harvest Wave 5\Household,sect10_harvestw5.csv,.csv,902.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect11a_harvestw5.csv,.csv,337.0
+wave5_2023_24\Post Harvest Wave 5\Household,sect11b_harvestw5.csv,.csv,172.6
+wave5_2023_24\Post Harvest Wave 5\Household,sect12_harvestw5.csv,.csv,17862.7
+wave5_2023_24\Post Harvest Wave 5\Household,sect1_harvestw5.csv,.csv,10187.5
+wave5_2023_24\Post Harvest Wave 5\Household,sect2_harvestw5.csv,.csv,12377.5
+wave5_2023_24\Post Harvest Wave 5\Household,sect2b_harvestw5.csv,.csv,2558.7
+wave5_2023_24\Post Harvest Wave 5\Household,sect2c_harvestw5.csv,.csv,1387.2
+wave5_2023_24\Post Harvest Wave 5\Household,sect3a_harvestw5.csv,.csv,6498.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect3b_harvestw5.csv,.csv,5335.1
+wave5_2023_24\Post Harvest Wave 5\Household,sect3c_harvestw5.csv,.csv,10380.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect3d_harvestw5.csv,.csv,2768.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect4a_harvestw5.csv,.csv,10996.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect4b_harvestw5.csv,.csv,424.5
+wave5_2023_24\Post Harvest Wave 5\Household,sect5a_harvestw5.csv,.csv,1235.4
+wave5_2023_24\Post Harvest Wave 5\Household,sect5b_harvestw5.csv,.csv,58548.3
+wave5_2023_24\Post Harvest Wave 5\Household,sect5c_harvestw5.csv,.csv,5960.2
+wave5_2023_24\Post Harvest Wave 5\Household,sect6a_harvestw5.csv,.csv,2634.4
+wave5_2023_24\Post Harvest Wave 5\Household,sect6b_harvestw5.csv,.csv,21723.1
+wave5_2023_24\Post Harvest Wave 5\Household,sect6c_harvestw5.csv,.csv,28549.8
+wave5_2023_24\Post Harvest Wave 5\Household,sect7_harvestw5.csv,.csv,933.5
+wave5_2023_24\Post Harvest Wave 5\Household,sect8a_harvestw5.csv,.csv,385.6
+wave5_2023_24\Post Harvest Wave 5\Household,sect8b_harvestw5.csv,.csv,1617.1
+wave5_2023_24\Post Harvest Wave 5\Household,sect8c_harvestw5.csv,.csv,437.6
+wave5_2023_24\Post Harvest Wave 5\Household,sect8d_harvestw5.csv,.csv,620.0
+wave5_2023_24\Post Harvest Wave 5\Household,sect9_harvestw5.csv,.csv,3733.6
+wave5_2023_24\Post Harvest Wave 5\Household,secta_harvestw5.csv,.csv,1524.9
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11a1_plantingw5.csv,.csv,1255.8
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11a_plantingw5.csv,.csv,666.4
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11b1_plantingw5.csv,.csv,3745.2
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11c1_plantingw5.csv,.csv,190.7
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11c1a_plantingw5.csv,.csv,2677.2
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11c1b_plantingw5.csv,.csv,614.6
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11e1_plantingw5.csv,.csv,1565.9
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11e2_plantingw5.csv,.csv,208.8
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11f_plantingw5.csv,.csv,2920.2
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11i_plantingw5.csv,.csv,1209.5
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11j_plantingw5.csv,.csv,736.5
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11k1_plantingw5.csv,.csv,296.3
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11k2_plantingw5.csv,.csv,229.8
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11k3_plantingw5.csv,.csv,126.6
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11l1_plantingw5.csv,.csv,3905.0
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect11l2_plantingw5.csv,.csv,5222.1
+wave5_2023_24\Post Planting Wave 5\Agriculture,sect12_plantingw5.csv,.csv,1798.5
+wave5_2023_24\Post Planting Wave 5\Community,sectc1_plantingw5.csv,.csv,388.2
+wave5_2023_24\Post Planting Wave 5\Community,sectc2_plantingw5.csv,.csv,7581.3
+wave5_2023_24\Post Planting Wave 5\Community,sectc3a_plantingw5.csv,.csv,52.5
+wave5_2023_24\Post Planting Wave 5\Community,sectc3b_plantingw5.csv,.csv,592.7
+wave5_2023_24\Post Planting Wave 5\Community,sectc4a_plantingw5.csv,.csv,578.4
+wave5_2023_24\Post Planting Wave 5\Community,sectc4b_plantingw5.csv,.csv,59.8
+wave5_2023_24\Post Planting Wave 5\Community,sectc4c_plantingw5.csv,.csv,246.1
+wave5_2023_24\Post Planting Wave 5\Community,sectc5_plantingw5.csv,.csv,1480.2
+wave5_2023_24\Post Planting Wave 5\Community,sectc6_plantingw5.csv,.csv,887.1
+wave5_2023_24\Post Planting Wave 5\Community,sectc7_plantingw5.csv,.csv,411.0
+wave5_2023_24\Post Planting Wave 5\Community,sectc_plantingw5.csv,.csv,39.6
+wave5_2023_24\Post Planting Wave 5\Household,sect10_plantingw5.csv,.csv,21370.5
+wave5_2023_24\Post Planting Wave 5\Household,sect11_plantingw5.csv,.csv,4965.6
+wave5_2023_24\Post Planting Wave 5\Household,sect1_plantingw5.csv,.csv,10724.6
+wave5_2023_24\Post Planting Wave 5\Household,sect1a_plantingw5.csv,.csv,3401.5
+wave5_2023_24\Post Planting Wave 5\Household,sect1b_plantingw5.csv,.csv,3161.9
+wave5_2023_24\Post Planting Wave 5\Household,sect1c_plantingw5.csv,.csv,91.0
+wave5_2023_24\Post Planting Wave 5\Household,sect1ca_plantingw5.csv,.csv,302.9
+wave5_2023_24\Post Planting Wave 5\Household,sect1d_plantingw5.csv,.csv,3834.3
+wave5_2023_24\Post Planting Wave 5\Household,sect1e_plantingw5.csv,.csv,3050.2
+wave5_2023_24\Post Planting Wave 5\Household,sect3_plantingw5.csv,.csv,8707.9
+wave5_2023_24\Post Planting Wave 5\Household,sect4a_plantingw5.csv,.csv,11735.3
+wave5_2023_24\Post Planting Wave 5\Household,sect4b_plantingw5.csv,.csv,116603.8
+wave5_2023_24\Post Planting Wave 5\Household,sect5a1_plantingw5.csv,.csv,2967.1
+wave5_2023_24\Post Planting Wave 5\Household,sect5a2_plantingw5.csv,.csv,382.0
+wave5_2023_24\Post Planting Wave 5\Household,sect5b_plantingw5.csv,.csv,3298.8
+wave5_2023_24\Post Planting Wave 5\Household,sect5c1_plantingw5.csv,.csv,438.0
+wave5_2023_24\Post Planting Wave 5\Household,sect5c2_plantingw5.csv,.csv,206.7
+wave5_2023_24\Post Planting Wave 5\Household,sect6a_plantingw5.csv,.csv,3889.0
+wave5_2023_24\Post Planting Wave 5\Household,sect6b_plantingw5.csv,.csv,61383.8
+wave5_2023_24\Post Planting Wave 5\Household,sect6c_plantingw5.csv,.csv,5398.3
+wave5_2023_24\Post Planting Wave 5\Household,sect7a_plantingw5.csv,.csv,2409.0
+wave5_2023_24\Post Planting Wave 5\Household,sect7b_plantingw5.csv,.csv,21506.7
+wave5_2023_24\Post Planting Wave 5\Household,sect7c_plantingw5.csv,.csv,28212.5
+wave5_2023_24\Post Planting Wave 5\Household,sect8_plantingw5.csv,.csv,938.1
+wave5_2023_24\Post Planting Wave 5\Household,sect9_plantingw5.csv,.csv,961.7
+wave5_2023_24\Post Planting Wave 5\Household,secta_plantingw5.csv,.csv,1478.1

@@ -1,0 +1,7 @@
+Split,Model,ROC_AUC,PR_AUC,Capture_Rate_Top20,Inclusion_Err_Top20,Exclusion_Err_Top20
+Holdout W3–W4 (Group HHID),Logistic Regression,0.6817,0.5148,0.3162,0.45,0.6838
+Out-of-Time W5 (2023),Logistic Regression,0.6946,0.7371,0.2683,0.2195,0.7317
+Holdout W3–W4 (Group HHID),Random Forest,0.7297,0.5743,0.3593,0.375,0.6407
+Out-of-Time W5 (2023),Random Forest,0.6818,0.7391,0.2731,0.2057,0.7269
+Holdout W3–W4 (Group HHID),HistGradientBoosting,0.7196,0.5704,0.3545,0.3833,0.6455
+Out-of-Time W5 (2023),HistGradientBoosting,0.674,0.7383,0.2742,0.2025,0.7258

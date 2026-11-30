@@ -1,0 +1,608 @@
+wave,file_id,file_name,description,case_count,var_count
+Wave 1,F1,w1agnsconversion,,2111,4
+Wave 1,F2,NGA_HouseholdGeovariables_Y1,,5000,47
+Wave 1,F3,NGA_PlotGeovariables_Y1,,5135,12
+Wave 1,F4,secta1_harvestw1,,6316,72
+Wave 1,F5,secta2_harvestw1,,5352,41
+Wave 1,F6,secta3_harvestw1,,13018,45
+Wave 1,F7,secta5a_harvestw1,,772,11
+Wave 1,F8,secta5b_harvestw1,,370,19
+Wave 1,F9,secta6_harvestw1,,4920,50
+Wave 1,F10,secta7_harvestw1,,1478,13
+Wave 1,F11,secta8_harvestw1,,291,15
+Wave 1,F12,secta9a1_harvestw1,,166,8
+Wave 1,F13,secta9a2_harvestw1,,61,50
+Wave 1,F14,secta9b1_harvestw1,,27,13
+Wave 1,F15,secta9b2_harvestw1,,10,38
+Wave 1,F16,secta10_harvestw1,,5701,11
+Wave 1,F17,secta41_harvestw1,,7326,11
+Wave 1,F18,secta42_harvestw1,,8661,18
+Wave 1,F19,sectaa_harvestw1,,3220,6
+Wave 1,F20,sectc_harvestw1,,494,12
+Wave 1,F21,sectc1_harvestw1,,2864,10
+Wave 1,F22,sectc2_harvestw1,,10558,14
+Wave 1,F23,sectc3_harvestw1,,6150,14
+Wave 1,F24,sectc4_harvestw1,,2162,18
+Wave 1,F25,sectc5_harvestw1,,14131,8
+Wave 1,F26,sectc6_harvestw1,,1991,11
+Wave 1,F27,sectc7_harvestw1,,5969,31
+Wave 1,F28,sectc8_harvestw1,,46471,8
+Wave 1,F29,sect1_harvestw1,,28292,73
+Wave 1,F30,sect2a_harvestw1,,18589,52
+Wave 1,F31,sect2b_harvestw1,,22788,37
+Wave 1,F32,sect3a_harvestw1,,23261,63
+Wave 1,F33,sect3b_harvestw1,,16712,32
+Wave 1,F34,sect4a_harvestw1,,27573,83
+Wave 1,F35,sect4b_harvestw1,,16623,42
+Wave 1,F36,sect5_harvestw1,,18975,52
+Wave 1,F37,sect6_harvestw1,,18824,22
+Wave 1,F38,sect7_harvestw1,,39808,23
+Wave 1,F39,sect8_harvestw1,,4929,67
+Wave 1,F40,sect9_harvestw1,,4593,62
+Wave 1,F41,sect10a_harvestw1,,9785,9
+Wave 1,F42,sect10b_harvestw1,,70934,17
+Wave 1,F43,sect10c_harvestw1,,52558,8
+Wave 1,F44,sect10ca_harvestw1,,4801,7
+Wave 1,F45,sect10cb_harvestw1,,2421,9
+Wave 1,F46,sect11a_harvestw1,,5735,9
+Wave 1,F47,sect11b_harvestw1,,22773,9
+Wave 1,F48,sect11c_harvestw1,,22731,9
+Wave 1,F49,sect11d_harvestw1,,1352,9
+Wave 1,F50,sect11e_harvestw1,,150,10
+Wave 1,F51,sect12_harvestw1,,4840,32
+Wave 1,F52,sect13_harvestw1,,4837,15
+Wave 1,F53,sect14_harvestw1,,83,21
+Wave 1,F54,sect15a_harvestw1,,2428,25
+Wave 1,F55,sect15b_harvestw1,,211,15
+Wave 1,F56,sect15b1_harvestw1,,4807,7
+Wave 1,F57,secta_harvestw1,,4939,41
+Wave 1,F58,sect11a_plantingw1,,3299,8
+Wave 1,F59,sect11a1_plantingw1,,6086,13
+Wave 1,F60,sect11b_plantingw1,,5997,44
+Wave 1,F61,sect11c_plantingw1,,5887,72
+Wave 1,F62,sect11d_plantingw1,,5790,48
+Wave 1,F63,sect11e_plantingw1,,12446,56
+Wave 1,F64,sect11f_plantingw1,,11472,20
+Wave 1,F65,sect11g_plantingw1,,950,25
+Wave 1,F66,sect11h_plantingw1,,11766,62
+Wave 1,F67,sect11i_plantingw1,,5115,43
+Wave 1,F68,sect11j_plantingw1,,1940,13
+Wave 1,F69,sect11k_plantingw1,,424,18
+Wave 1,F70,sect11l1_plantingw1,,1152,10
+Wave 1,F71,sect11l2_plantingw1,,725,20
+Wave 1,F72,sect12_plantingw1,,7163,10
+Wave 1,F73,sectc_plantingw1,,487,7
+Wave 1,F74,sectc1_plantingw1,,2823,12
+Wave 1,F75,sectc2_plantingw1,,23441,10
+Wave 1,F76,sectc3a_plantingw1,,472,6
+Wave 1,F77,sectc3b_plantingw1,,2986,17
+Wave 1,F78,sectc3c_plantingw1,,1007,17
+Wave 1,F79,sectc4a_plantingw1,,2300,10
+Wave 1,F80,sectc4b_plantingw1,,1784,18
+Wave 1,F81,sect1_plantingw1,,27588,30
+Wave 1,F82,sect2_plantingw1,,23321,38
+Wave 1,F83,sect3_plantingw1,,23284,52
+Wave 1,F84,sect4_plantingw1,,15319,54
+Wave 1,F85,sect5_plantingw1,,38947,8
+Wave 1,F86,sect5b_plantingw1,,56816,11
+Wave 1,F87,sect6_plantingw1,,4448,50
+Wave 1,F88,sect7a_plantingw1,,9010,9
+Wave 1,F89,sect7b_plantingw1,,72928,21
+Wave 1,F90,sect9_plantingw1,,4996,31
+Wave 1,F91,sect10_plantingw1,,522,14
+Wave 1,F92,sect81_plantingw1,,6125,9
+Wave 1,F93,sect82_plantingw1,,25045,9
+Wave 1,F94,sect83_plantingw1,,22840,9
+Wave 1,F95,sect84_plantingw1,,2356,9
+Wave 1,F96,sect85_plantingw1,,165,10
+Wave 1,F97,secta_plantingw1,,5000,43
+Wave 1,F98,cons_agg_wave1_visit1,Consumption aggregate data (visit 1),4933,80
+Wave 1,F99,cons_agg_wave1_visit2,Consumption aggregate data (visit 2),4839,80
+Wave 2,F18,NGA_HouseholdGeovars_Y2,,4803,48
+Wave 2,F19,NGA_PlotGeovariables_Y2,,5340,12
+Wave 2,F20,sect1_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 1 (Household Roster). The data also contains geographic area identification variables.",29315,66
+Wave 2,F21,sect2_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 2 (Education). The data also contains geographic area identification variables.",27165,47
+Wave 2,F22,sect3a_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 3A (Labor - 7 days). The data also contains geographic area identification variables.",26529,67
+Wave 2,F23,sect3b_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 3B (Labor - 12 months). The data also contains geographic area identification variables.",6295,29
+Wave 2,F24,sect3c_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 3C (Labor - 6 months). The data also contains geographic area identification variables.",4930,29
+Wave 2,F25,sect3d_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 3D (Labor Activity Table). The data also contains geographic area identification variables.",6712,43
+Wave 2,F26,sect3e_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 3E (Labor Activity Summary). The data also contains geographic area identification variables.",7056,30
+Wave 2,F27,sect4a_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 4A (Credit and Savings). The data also contains geographic area identification variables.",16200,46
+Wave 2,F28,sect4b_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 4B (Financial Capability). The data also contains geographic area identification variables.",18055,38
+Wave 2,F29,sect5a_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 5a (Household Assets). The data also contains geographic area identification variables.",161364,10
+Wave 2,F30,sect5b_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 5b (Household Assets). The data also contains geographic area identification variables.",54171,12
+Wave 2,F31,sect6_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 6 (Non-Farm Enterprises and Income Generating Activities). The data also contains geographic area identification variables.",5367,75
+Wave 2,F32,sect7a_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 7A (Meals away from home). The data also contains geographic area identification variables.",42273,11
+Wave 2,F33,sect7b_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 7B (Food Expenditure). The data also contains geographic area identification variables.",450906,21
+Wave 2,F34,sect8a_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 8A (Non-Food Expenditure - 7 days). The data also contains geographic area identification variables.",18788,11
+Wave 2,F35,sect8b_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 8B (Non-Food Expenditure - One month recall). The data also contains geographic area identification variables.",136213,11
+Wave 2,F36,sect8c_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 8C (Non-Food Expenditure - 6 months recall). The data also contains geographic area identification variables.",140910,11
+Wave 2,F37,sect8d_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 8d (Non-Food Expenditure - 12 months recall). The data also contains geographic area identification variables.",79849,11
+Wave 2,F38,sect8e_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 8e (Non-Food Expenditure - 12 months recall, non-food items that may not have been purchased). The data also contains geographic area identification variables.",9394,12
+Wave 2,F39,sect9_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 9 (Food Security). The data also contains geographic area identification variables.",4697,33
+Wave 2,F40,sect10_plantingw2,"Data collected using Post Planting Household Questionnaire, Section 10 (Other Household Income). The data also contains geographic area identification variables.",4697,22
+Wave 2,F42,sect11a_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11A (Plot Roster). The data also contains geographic area identification variables.",3112,9
+Wave 2,F43,sect11a1_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11A (Plot Roster) and questions 4 to 6. The data also contains geographic area identification variables.",5893,14
+Wave 2,F44,sect11b1_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11B1 (Land Inventory). The data also contains geographic area identification variables.",5876,79
+Wave 2,F45,sect11b2_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11B2 (Land Tenure). The data also contains geographic area identification variables.",5802,28
+Wave 2,F46,sect11c1_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11C1 (Planting Labor). The data also contains geographic area identification variables.",5676,33
+Wave 2,F47,sect11c2_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11C2 (Input Cost). The data also contains geographic area identification variables.",5796,72
+Wave 2,F48,sect11d_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11D (Fertilizer Acquisition). The data also contains geographic area identification variables.",5769,54
+Wave 2,F49,sect11e_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11E (Seed Acquisition). The data also contains geographic area identification variables.",12563,57
+Wave 2,F50,sect11f_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11F (Planted Field Crops). The data also contains geographic area identification variables.",11608,30
+Wave 2,F51,sect11g_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11G (Planted Tree Crops). The data also contains geographic area identification variables.",1479,25
+Wave 2,F52,sect11h_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11H (Marketing). The data also contains geographic area identification variables.",11852,56
+Wave 2,F53,sect11i_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11I (Animal Holdings). The data also contains geographic area identification variables.",70863,45
+Wave 2,F54,sect11j_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11J (Animal Costs). The data also contains geographic area identification variables.",27729,15
+Wave 2,F55,sect11k_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11K (Agriculture By-Product). The data also contains geographic area identification variables.",24648,20
+Wave 2,F56,sect11l1_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11L1 (Extension Services 1). The data also contains geographic area identification variables.",36972,11
+Wave 2,F57,sect11l2_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 11L2 (Extension Services 2). The data also contains geographic area identification variables.",43134,22
+Wave 2,F58,sect12_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section 12 (Network Roster). The data also contains geographic area identification variables.",7209,11
+Wave 2,F59,sectaa_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Type of questionnaire used. The data also contains geographic area identification variables.",3228,10
+Wave 2,F60,sectc_plantingw2,"Data collected using Post Planting Community Questionnaire, Survey Staff Details (data contains date of interview, supervisor and enumerator information). The data also contains geographic area identification variables.",497,12
+Wave 2,F61,sectc1_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 1 (Respondent Characteristics). The data also contains geographic area identification variables.",3158,13
+Wave 2,F62,sectc2_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 2 (Food Prices). The data also contains geographic area identification variables.",21405,9
+Wave 2,F63,sectc3a_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 3 (Labor) and question 1. The data also contains geographic area identification variables.",497,6
+Wave 2,F64,sectc3b_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 3 (Labor) and questions 2 to 13. The data also contains geographic area identification variables.",2770,18
+Wave 2,F65,sectc3c_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 3 (Labor) and questions 14 to 23. The data also contains geographic area identification variables.",636,17
+Wave 2,F66,sectc4a_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 4 (Land Prices and Credit) and questions 1 to 4. The data also contains geographic area identification variables.",3464,10
+Wave 2,F67,sectc4b_plantingw2,"Data collected using Post Planting Community Questionnaire, Section 4 (Land Prices and Credit) and questions 5 to 16. The data also contains geographic area identification variables.",1975,18
+Wave 2,F68,sect1_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 1 (Household Roster). The data also contains geographic area identification variables.",30236,68
+Wave 2,F69,sect2a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 2A (Education - New Household Members). The data also contains geographic area identification variables.",27382,52
+Wave 2,F70,sect2b_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 2A (Education - Original Household Members). The data also contains geographic area identification variables.",27729,38
+Wave 2,F71,sect3a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 3A (Labour). The data also contains geographic area identification variables.",28264,79
+Wave 2,F72,sect3b_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 3B (Labor - 12 months). The data also contains geographic area identification variables.",28365,29
+Wave 2,F73,sect4a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 4A (Health). The data also contains geographic area identification variables.",28352,84
+Wave 2,F74,sect4b_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 4B (Child Immunization). The data also contains geographic area identification variables.",28451,44
+Wave 2,F75,sect5_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 5 (Information and Communication Technology). The data also contains geographic area identification variables.",29971,54
+Wave 2,F76,sect6_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 6 (Remittances). The data also contains geographic area identification variables.",30236,24
+Wave 2,F77,sect7_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 7 (Household Assets Sale and Acquisition). The data also contains geographic area identification variables.",160011,23
+Wave 2,F78,sect8_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 8 (Housing). The data also contains geographic area identification variables.",4789,66
+Wave 2,F79,sect9_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 9 (Non-Farm Enterprises and Income Generating Activities). The data also contains geographic area identification variables.",5930,75
+Wave 2,F80,sect10a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 10A (Meals away from Home). The data also contains geographic area identification variables.",43101,11
+Wave 2,F81,sect10b_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 10B (Food Expenditure). The data also contains geographic area identification variables.",494866,21
+Wave 2,F82,sect10c_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption). The data also contains geographic area identification variables.",52679,10
+Wave 2,F83,sect10ca_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption) and question 9. The data also contains geographic area identification variables.",4789,8
+Wave 2,F84,sect10cb_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption) and questions 10&11. The data also contains geographic area identification variables.",5739,11
+Wave 2,F85,sect11a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 11 (Non-Food Expenditure - 7 days recall). The data also contains geographic area identification variables.",19156,11
+Wave 2,F86,sect11b_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 11 (Non-Food Expenditure - One month recall). The data also contains geographic area identification variables.",138881,11
+Wave 2,F87,sect11c_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 11 (Non-Food Expenditure - 6 months recall). The data also contains geographic area identification variables.",143670,11
+Wave 2,F88,sect11d_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 11 (Non-Food Expenditure - 12 months recall). The data also contains geographic area identification variables.",81413,11
+Wave 2,F89,sect11e_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 11 (Non-Food Expenditure - 12 months recall, non-food items that may not have been purchasedl). The data also contains geographic area identification variables.",9578,12
+Wave 2,F90,sect12_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 12 (Food Security). The data also contains geographic area identification variables.",4789,33
+Wave 2,F91,sect13_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 13 (Other Household Income). The data also contains geographic area identification variables.",4789,22
+Wave 2,F92,sect14_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 14 (Safty Nets). The data also contains geographic area identification variables.",62257,23
+Wave 2,F93,sect15a_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 15A (Economic Shocks). The data also contains geographic area identification variables.",105358,25
+Wave 2,F94,sect15b1_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 15B (Deaths) and question 1. The data also contains geographic area identification variables.",4789,8
+Wave 2,F95,sect15b2_harvestw2,"Data collected using Post Harvest Household Questionnaire, Section 15B (Deaths). The data also contains geographic area identification variables.",361,15
+Wave 2,F97,secta1_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A1 (Land and Dry Season Planting). The data also contains geographic area identification variables.",6124,72
+Wave 2,F98,secta2_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A2 (Harvest Labour). The data also contains geographic area identification variables.",5919,44
+Wave 2,F99,secta3_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A3 (Agricultural Production - Harvest of Field and Tree Crops). The data also contains geographic area identification variables.",12948,43
+Wave 2,F100,secta5a_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A5a (Extension Services). The data also contains geographic area identification variables.",41262,13
+Wave 2,F101,secta5b_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A5b (Extension Services). The data also contains geographic area identification variables.",295,21
+Wave 2,F102,secta6_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A6 (Animal Holdings). The data also contains geographic area identification variables.",69828,42
+Wave 2,F103,secta7_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A7 (Animal Costs). The data also contains geographic area identification variables.",19476,15
+Wave 2,F104,secta8_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A8 (Other Agricultural Income). The data also contains geographic area identification variables.",17224,22
+Wave 2,F105,secta9a1_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A9a (Fishing) and question 1. The data also contains geographic area identification variables.",3042,8
+Wave 2,F106,secta9a2_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A9a (Fishing). The data also contains geographic area identification variables.",469,51
+Wave 2,F107,secta9b1_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenues) and questions 1&2. The data also contains geographic area identification variables.",67,9
+Wave 2,F108,secta9b2_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenues) and questions 3 to 9. The data also contains geographic area identification variables.",283,17
+Wave 2,F109,secta9b3_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenues) and questions 10 to 25. The data also contains geographic area identification variables.",47,40
+Wave 2,F110,secta10_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A10 (Network Roster). The data also contains geographic area identification variables.",4199,12
+Wave 2,F111,secta41_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A4 (Agricultural Capital) and question 1. The data also contains geographic area identification variables.",69956,11
+Wave 2,F112,secta42_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A4 (Agricultural Capital) and questions 2 to 8. The data also contains geographic area identification variables.",11409,18
+Wave 2,F113,sectaa_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Type of questionnaire used. The data also contains geographic area identification variables.",3176,12
+Wave 2,F114,food_conv_w2ph,"This data contains post harvest item names and codes, unit code, conversion rate, and standard unit.",453,4
+Wave 2,F115,food_conv_w2pp,"This data contains post planting item names and codes, unit code, conversion rate, and standard unit.",385,4
+Wave 2,F117,PTrack,"This data contains individual interview status, sex of individual, and relationship to head of HH information.",31459,12
+Wave 2,F118,w2agnsconversion,"The data contains crop name, crop code, non-standard unit code, unit conversion value and standard unit.",2177,5
+Wave 2,F119,cons_agg_wave2_visit1,Consumption aggregate data (visit 1),4600,80
+Wave 2,F120,cons_agg_wave2_visit2,Consumption aggregate data (visit 2),4738,80
+Wave 2,F121,HHTrack,"This data contains household interview status for wave 1 and wave 2, wave 1 and wave 2 population weights, and combined wave 1 and wave 2 population weights.",5000,22
+Wave 2,F122,secta_harvestw2,"Data collected using Post Harvest Agriculture Questionnaire, Section A (Household Identification). The data also contains geographic area identification variables.",4854,44
+Wave 2,F123,secta_plantingw2,"Data collected using Post Planting Agriculture Questionnaire, Section A (Household Identification). The data also contains geographic area identification variables.",4859,47
+Wave 3,F2,sect1_plantingw3,"Individual level data on relationship to the household, gender, year of birth, age, marital status, spouse identification, parental status, and place of birth 	
+- collected through Post Planting Household Questionnaire, Section 1 (Household Roster)",32139,53
+Wave 3,F3,sect3_plantingw3,"Individual level data on labor market participation during the last seven days, wage work, and domestic activities within the home (all individuals 5 years and above)
+- collected through Post Planting Household Questionnaire, Section 3 (Labor)",26735,73
+Wave 3,F4,sect4a_plantingw3,"Individual level data on saving and insurance (all individuals 15 years and above)
+- collected through Post Planting Household Questionnaire, Section 4A (Savings and Insurance)",26871,30
+Wave 3,F5,sect4b_plantingw3,"Individual level data on mobile phone access and usage habits (all individuals 10 years and above)
+- collected through Post Planting Household Questionnaire, Section 4B (Mobile Phone Banking)",26871,28
+Wave 3,F6,sect4c1_plantingw3,"Household level data on credit history including loans received, loans pending, or loan refusals
+- collected through Post Planting Household Questionnaire, Section 4C (Credit), question 1",4611,7
+Wave 3,F7,sect4c2_plantingw3,"Household level data on credit history including loans received, loans pending, or loan refusals
+- collected through Post Planting Household Questionnaire, Section 4C (Credit), questions 2 to 11",900,22
+Wave 3,F8,sect4c3_plantingw3,"Household level data on credit history including loans received, loans pending, or loan refusals
+- collected through Post Planting Household Questionnaire, Section 4C (Credit), questions 12 to 17",4611,22
+Wave 3,F9,sect5_plantingw3,"Household level data on ownership of assets
+- collected through Post Planting Household Questionnaire, Section 5 (Household Assets)",188230,14
+Wave 3,F10,sect7a_plantingw3,"Data on meals prepared and consumed outside home (in the past 7 days)
+- collected through Post Planting Household Questionnaire, Section 7A (Meals Away from Home)",41318,10
+Wave 3,F12,sect8a_plantingw3,"Data on non-food expenditure within the household (in the past 7 days)
+- collected through Post Planting Household Questionnaire, Section 8 (Non-food Expenditure), questions 1 and 2",18363,10
+Wave 3,F13,sect8b_plantingw3,"Data on non-food expenditure within the household (one month recall)
+- collected through Post Planting Household Questionnaire, Section 8 (Non-food Expenditure), questions 3 and 4",137729,10
+Wave 3,F14,sect8c_plantingw3,"Data on non-food expenditure within the household (6 month recall)
+- collected through Post Planting Household Questionnaire, Section 8 (Non-food Expenditure), questions 5 and 6",188230,10
+Wave 3,F15,sect9_plantingw3,"Household level data on food security status of households in during the past 7 days/12 months
+- collected through Post Planting Household Questionnaire, Section 9 (Food Security)",4591,34
+Wave 3,F16,sect9b_plantingw3,"Household level data on the stability of food consumption required to meet nutritional needs 	
+- collected through Post Planting Household Questionnaire, Section 9B (Subjective Wellbeing)",4611,18
+Wave 3,F17,sect11_plantingw3,"Household level data on homeownership and characteristics of home
+- collected through Post Planting Household Questionnaire, Section 11 (Housing)",4611,75
+Wave 3,F18,sectaa_plantingw3,"Household level data on household location and identification data as well as administrative data as regards administering and managing the questionnaire
+- collected through Post Planting Agriculture Questionnaire, Section A-1 (Household Identification)",4696,45
+Wave 3,F19,sect11a_plantingw3,"Plot level data on all plots owned and/or managed by the Household
+- collected through Post Planting Agriculture Questionnaire, Section 11A (Plot Roster), questions 1 and 2",4611,8
+Wave 3,F20,sect11a1_plantingw3,"Plot level data on all plots owned and/or managed by the Household
+- collected through Post Planting Agriculture Questionnaire, Section 11A (Plot Roster), questions 4 to 6",5824,16
+Wave 3,F21,sect11b1_plantingw3,"Data on plot acquisition, tenure and use
+- collected through Post Planting Agriculture Questionnaire, Section 11B1 (Land Inventory)",5824,86
+Wave 3,F22,sect11c1_plantingw3,"Plot level data on household members and hired labour that worked in planting activities on the plot
+- collected through Post Planting Agriculture Questionnaire, Section 11C1 (Labor)",5824,35
+Wave 3,F23,sect11e_plantingw3,"Crop level data on source, quantity and cost of seeds used on the plot
+- collected through Post Planting Agriculture Questionnaire, Section 11E (Seed Acquisition)",11840,57
+Wave 3,F24,sect11f_plantingw3,"Data on crops planted on the plot, amount of crops planted and expected harvest
+- collected through Post Planting Agriculture Questionnaire, Section 11F (Planted Field and Tree Crops)",11830,40
+Wave 3,F25,sect11i_plantingw3,"Data on farm animals owned by the household and commercial activity with these animals
+- collected through Post Planting Agriculture Questionnaire, Section 11I (Animal Holdings)",69275,47
+Wave 3,F26,sect11j_plantingw3,"Data on livestock farmer caretaker activities and costs
+- collected through Post Planting Agriculture Questionnaire, Section 11J (Animal Costs)",27197,14
+Wave 3,F27,sect11k_plantingw3,"Data on trading activity in agricultural by-products
+- collected through Post Planting Agriculture Questionnaire, Section 11K (Agricultural By-product)",24159,21
+Wave 3,F28,sect11l1_plantingw3,"Data on main source (government and non-governmental) of farming advice on select agricultural activities
+- collected through Post Planting Agriculture Questionnaire, Section 11L1 (Extension Services 1)",36239,11
+Wave 3,F29,sect11l2_plantingw3,"Data on details of information provided by main source on agricultural activities
+- collected through Post Planting Agriculture Questionnaire, Section 11L2 (Extension Services 2)",42279,21
+Wave 3,F30,sect12_plantingw3,"Roster of places or businesses where the household sells and purchases agricultural produce and/or supplies
+- collected through Post Planting Agriculture Questionnaire, Section 12 (Network Roster)",4793,10
+Wave 3,F31,sectc_plantingw3,"Community level data
+- collected through Post Planting Community Questionnaire, Community Identification and Survey Staff Details Sections",500,7
+Wave 3,F32,sectc1_plantingw3,"Community data on respondent characteristics
+- collected through Post Planting Community Questionnaire, Section 1 (Respondent Characteristics)",2748,13
+Wave 3,F33,sectc2a_plantingw3,"Data on food price, 1st location
+- collected through Post Planting Community Questionnaire, Section 2 (Food Prices - 1st location)",27780,10
+Wave 3,F34,sectc2b_plantingw3,"Data on food price, 2nd location
+- collected through Post Planting Community Questionnaire, Section 2 (Food Prices - 2nd location)",10172,10
+Wave 3,F35,sectc3a_plantingw3,"Community level data on labor
+- collected through Post Planting Community Questionnaire, Section 3 (Labor), question 1",500,6
+Wave 3,F36,sectc3b_plantingw3,"Community level data on type of activities hired laborers performed in the fields
+- collected through Post Planting Community Questionnaire, Section 3 (Labor), questions 2 to 13",5808,18
+Wave 3,F37,sectc4a_plantingw3,"Community level data on access/ rights to land and land prices data
+- collected through Post Planting Community Questionnaire, Section 4 (Land Prices and Credit), questions 1 to 4",3388,10
+Wave 3,F38,sectc4b_plantingw3,"Community level data on credit
+- collected through Post Planting Community Questionnaire, Section 4 (Land Prices and Credit), questions 5 to 16",1936,18
+Wave 3,F40,sect1_harvestw3,"Individual level data on relationship to the household, gender, year of birth, age, marital status, polygamous marriages, spouse identification, parental status, place of birth, date joined household if new, migration
+- collected through Post-Harvest Household Questionnaire, Section 1 (Household Roster)",32827,63
+Wave 3,F41,sect2_harvestw3,"Individual level data on educational attainment, school characteristics, and expenditures
+- collected through Post-Harvest Household Questionnaire, Section 2 (Education)",26176,46
+Wave 3,F42,sect3_harvestw3,"Individual level data on labour market activity and information on employment in one or more industries in the past 6 months of all household members 5 years and older
+- collected through Post-Harvest Household Questionnaire, Section 3 (Labor)",26176,86
+Wave 3,F43,sect4a_harvestw3,"Household member/ individual level health data
+- collected through Post-Harvest Household Questionnaire, Section 4 (Health)",26176,63
+Wave 3,F44,sect4b_harvestw3,"Individual level (child between 2 and 18 years old) data on child development, information about ability to communucate and motor skills
+- collected through Post-Harvest Household Questionnaire, Section 4B (Child Development)",26176,40
+Wave 3,F45,sect6_harvestw3,"Individual level (10 years old or older) data on remittances received from abroad by household members 10 years and older
+- collected through Post-Harvest Household Questionnaire, Section 6 (Remittances)",25737,20
+Wave 3,F46,sect6a_harvestw3,"Household level data on household preferences
+- collected through Post-Harvest Household Questionnaire, Section 6A (Behavior)",4582,22
+Wave 3,F47,sect6b_harvestw3,"Household level data on emotional or mental state
+- collected through Post-Harvest Household Questionnaire, Section 6B (Attitude)",45820,10
+Wave 3,F48,sect9_harvestw3,"Data on income generating activity
+- collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm enterprises and income generating activities), questions 1 to 28",6246,94
+Wave 3,F49,sect9b_harvestw3,"Data on income generating activity
+- collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm enterprises and income generating activities), questions 29 and 30",4582,12
+Wave 3,F50,sect10a_harvestw3,"Data on meals prepared and consumed outside the home (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 10A (Meals Away from Home)",41238,10
+Wave 3,F52,sect10c_harvestw3,"Data on aggregate food consumption (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption), question 8",50402,9
+Wave 3,F53,sect10ca_harvestw3,"Data on aggregate food consumption (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption), question 9",4582,7
+Wave 3,F54,sect10cb_harvestw3,"Data on aggregate food consumption (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 10C (Aggregate Food Consumption), questions 10 and 11",6968,10
+Wave 3,F55,sect11a_harvestw3,"Data on non-food expenditure within the household (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 11 (Non-food Expenditure), questions 1 and 2",18328,10
+Wave 3,F56,sect11b_harvestw3,"Data on non-food expenditure within the household (one month recall)
+- collected through Post Harvest Household Questionnaire, Section 11 (Non-food Expenditure), questions 3 and 4",137460,10
+Wave 3,F57,sect11c_harvestw3,"Data on non-food expenditure within the household (six month recall)
+- collected through Post Harvest Household Questionnaire, Section 11 (Non-food Expenditure), questions 5 and 6",187862,10
+Wave 3,F58,sect11d_harvestw3,"Data on non-food expenditure within the household (twelve month recall)
+- collected through Post Harvest Household Questionnaire, Section 11 (Non-food Expenditure), questions 7 and 8",77894,10
+Wave 3,F59,sect11e_harvestw3,"Data on non-food expenditure within the household (twelve month recall)
+- collected through Post Harvest Household Questionnaire, Section 11 (Non-food Expenditure), questions 9 to 11",9164,11
+Wave 3,F60,sect12_harvestw3,"Household level data on quantity of food, preferred foods and variety of foods available to household members based on economic reasons
+- collected through Post Harvest Household Questionnaire, Section 12 (Food Security)",4582,34
+Wave 3,F61,sect13_harvestw3,"Household level data on miscellaneous income received by household
+- collected through Post Harvest Household Questionnaire, Section 13 (Other Household Income)",4582,21
+Wave 3,F62,sect14_harvestw3,"Household level data on household access to and utilization of safety nets
+- collected through Post Harvest Household Questionnaire, Section 14 (Safety Nets)",64148,23
+Wave 3,F63,sect15a_harvestw3,"Data on economic shocks affecting the household since 2014
+- collected through Post Harvest Household Questionnaire, Section 15A (Economic Shocks)",100804,26
+Wave 3,F64,sect15b1_harvestw3,"Data on deaths of household members in the past 12 months, including age of deceased and cause of death
+- collected through Post Harvest Household Questionnaire, Section 15B (Deaths), question 1",4582,7
+Wave 3,F65,sect15b2_harvestw3,"Data on deaths of household members in the past 12 months, including age of deceased and cause of death
+- collected through Post Harvest Household Questionnaire, Section 15B (Deaths), questions 2 to 6",798,14
+Wave 3,F66,sect15c_harvestw3,"Data on the frequency of various types of violence experienced by any member of the household
+- collected through Post Harvest Household Questionnaire, Section 15C (Conflict)",54984,43
+Wave 3,F67,sectaa_harvestw3,"Household level data on household location and identification data as well as administrative data as regards administering and managing the questionnaire
+- collected through Post Harvest Agriculture Questionnaire, Section A-1 (Household Identification)",4592,50
+Wave 3,F68,secta1_harvestw3,"Data on follow-up on use of land for in post- planting visit and data on any subsequent planting or other use of the plot
+- collected through Post Harvest Agriculture Questionnaire, Section A-1 (Land)",5918,50
+Wave 3,F69,secta2_harvestw3,"Data on household members and hired labour that worked in crop harvesting activities on the plot
+- collected through Post Harvest Agriculture Questionnaire, Section A2 (Labor)",5916,111
+Wave 3,F70,secta3i_harvestw3,"Data on quantity and value of field crops produced
+- collected through Post Harvest Agriculture Questionnaire, Section A3.i (Crop Harvest)",11956,29
+Wave 3,F71,secta3ii_harvestw3,"Data on quantity and value of field crops produced
+- collected through Post Harvest Agriculture Questionnaire, Section A3.ii (Crop Disposition)",8544,59
+Wave 3,F72,secta4_harvestw3,"Data on ownership and value of agricultural machinery and tools owned by the household
+- collected through Post Harvest Agriculture Questionnaire, Section A4 (Agricultural Capital)",72650,23
+Wave 3,F73,secta5a_harvestw3,"Data on extension services provided to the household
+- collected through Post Harvest Agriculture Questionnaire, Section A5a (Extension Services)",37778,12
+Wave 3,F74,secta5b_harvestw3,"Data on access to and utilization of technical support from various sources (government and non-government)
+- collected through Post Harvest Agriculture Questionnaire, Section A5a (Extension Services)",532,20
+Wave 3,F75,secta8_harvestw3,"Data on income from sale of agricultural products not capture previous section under crops and livestock
+- collected through Post Harvest Agriculture Questionnaire, Section A8 (Other Agricultural Income)",23248,21
+Wave 3,F76,secta9a1_harvestw3,"Data on fishing activities, includes capture, harvesting and processing
+- collected through Post Harvest Agriculture Questionnaire, Section A9a (Fishing), question 1",2906,7
+Wave 3,F77,secta9a2_harvestw3,"Data on fishing activities, includes capture, harvesting and processing
+- collected through Post Harvest Agriculture Questionnaire, Section A9a (Fishing), questions 2 to 18",301,46
+Wave 3,F78,secta9b1_harvestw3,"Data on boat usage and the use of hired labor
+- collected through Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenu), questions 1 and 2",43,8
+Wave 3,F79,secta9b2_harvestw3,"Data on boat usage and the use of hired labor
+- collected through Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenu), questions 3 to 9",301,15
+Wave 3,F80,secta9b3_harvestw3,"Data on boat usage and the use of hired labor
+- collected through Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenu), questions 10 to 22",43,37
+Wave 3,F81,secta10_harvestw3,"Roster of places or businesses where the household sells and purchases agricultural produce and/or supplies
+- collected through Post Harvest Agriculture Questionnaire, Section A9b (Fishing Capital and Revenu)",5178,10
+Wave 3,F82,secta11c2_harvestw3,"Data on pesticide use, herbicide use, animal traction, equipment and machinery use
+- collected through Post Harvest Agriculture Questionnaire, Section 11C2 (Input Cost)",5916,71
+Wave 3,F83,secta11d_harvestw3,"Data on left over (inorganic fertilizer), free (inorganic fertilizer), source of commercial (inorganic fertilizer), organic fertilizer use
+- collected through Post Harvest Agriculture Questionnaire, Section 11D (Fertilizer Acquisition)",5916,69
+Wave 3,F84,sectc_harvestw3,"Community level data
+- collected through Post Harvest Community Questionnaire, Community Identification and Survey Staff Details Sections",500,8
+Wave 3,F87,sectc3_harvestw3,"Data on community organizations
+- collected through Post Harvest Community Questionnaire, Section C3 (Community Organizations)",7305,13
+Wave 3,F88,sectc4_harvestw3,"Data on community resource management
+- collected through Post Harvest Community Questionnaire, Section C4 (Community Resource Management)",2435,17
+Wave 3,F89,sectc5_harvestw3,"Data on community changes
+- collected through Post Harvest Community Questionnaire, Section C5 (Community Changes)",16558,7
+Wave 3,F90,sectc6_harvestw3,"Data on community key events
+- collected through Post Harvest Community Questionnaire, Section C6 (Community Key Events)",2038,11
+Wave 3,F91,sectc6a1_harvestw3,"Data on violent events occurring in the community
+- collected through Post Harvest Community Questionnaire, Section C6A (Conflict), questions 1 to 11",6000,32
+Wave 3,F92,sectc6a2_harvestw3,"Data on violent events occurring in the community
+- collected through Post Harvest Community Questionnaire, Section C6A (Conflict), question 12",500,9
+Wave 3,F93,sectc6a3_harvestw3,"Data on violent events occurring in the community
+- collected through Post Harvest Community Questionnaire, Section C6A (Conflict), questions 13 to 15",500,16
+Wave 3,F94,sectc7_harvestw3,"Data on community needs, actions and achievements
+- collected through Post Harvest Community Questionnaire, Section C7 (Community Needs, Actions and Achievements)",7305,31
+Wave 3,F95,sectc8a_harvestw3,"Data on food prices, 1st location
+- collected through Post Harvest Community Questionnaire, Section C8a (Food Prices, 1st Location)",28869,10
+Wave 3,F96,sectc8b_harvestw3,"Data on food prices, 2nd location
+- collected through Post Harvest Community Questionnaire, Section C8b (Food Prices - 2nd Location)",8887,10
+Wave 3,F97,NGA_HouseholdGeovars_Y3,Household level geospatial data,4613,48
+Wave 3,F98,NGA_PlotGeovariables_Y3,Plot level geospatial data,5951,11
+Wave 3,F102,PTrack,Data on status of individuals across all six visits of the three waves.,34898,20
+Wave 3,F104,sectc1_harvestw3,"Community data on respondent characteristics
+- collected through Post Harvest Community Questionnaire, Section C1 (Respondent Characteristics)",2828,13
+Wave 3,F107,sect7b_plantingw3,"Data on food expenditure within the household (in the past 7 days)
+- collected through Post Planting Household Questionnaire, Section 7B (Food Expenditure)",532555,25
+Wave 3,F108,sect10b_harvestw3,"Data on food expenditure (in the past 7 days)
+- collected through Post Harvest Household Questionnaire, Section 10B (Food Expenditure)",531280,25
+Wave 3,F109,sectc2_harvestw3,"Data on community infrastructure and transportation
+- collected through Post Harvest Community Questionnaire, Section C2 (Community Infrastructure and Transportation)",12175,14
+Wave 3,F110,HHTrack,Data on status of households across all six visits of the three waves. The data also contains the full set of survey weights.,5000,33
+Wave 3,F111,ag_conv_w3,This dataset contains the conversion factors (from non-standard units to standard units) for crops to be used with the agricultural module.,711,12
+Wave 3,F112,food_conv_w3,This dataset contains the conversion factors (from non-standard units to standard units) for food quantities in the food consumption file.,1029,13
+Wave 3,F113,cons_agg_wave3_visit1,Consumption aggregate data (visit 1),4590,80
+Wave 3,F114,cons_agg_wave3_visit2,Consumption aggregate data (visit 2),4579,80
+Wave 3,F115,secta_harvestw3,"Data on household identifier variables, enumerator, supervisor, and data entry clerk identifiers, date and time of interview and data entry, and observation notes by enumerator regarding the interview
+- collected through Post-Harvest Household Questionnaire, Section A-1 (Household Identification)",4592,53
+Wave 3,F116,secta_plantingw3,"Household level data on Household identifier variables, enumerator, supervisor, and data entry clerk identifiers, date and time of interview and data entry, and observation notes by enumerator regarding the interview
+- collected through Post Planting Household Questionnaire, Section A-1 (Household Identification)",4696,48
+Wave 4,F2,sect1_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 1 (Roster)",30346,48
+Wave 4,F3,sect3_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 3 (Labor)",27607,122
+Wave 4,F4,sect3b_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 3B (Time Use)",27597,32
+Wave 4,F5,sect3q38_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 3 (Labor) and question 38",5049,13
+Wave 4,F6,sect4a1_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4A (Saving and Insurance)",27607,45
+Wave 4,F7,sect4a2_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4A (Saving and Insurance) and question 17 (type of insurance household had the past 12 months)",5051,28
+Wave 4,F8,sect4b_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4B (ICT - Mobile Phone Banking)",27607,20
+Wave 4,F9,sect4c1_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4C (Credit) and question 1",5052,7
+Wave 4,F10,sect4c2_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4C (Credit) and questions 2, 4, 7, 8, 19, 11, 18 to 27",844,33
+Wave 4,F11,sect4c3_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 4C (Credit) and questions 16 and 17",4281,12
+Wave 4,F12,sect5_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 5 (Household Assets)",181800,22
+Wave 4,F13,sect7a_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 7A (Meals Away from Home)",45441,9
+Wave 4,F14,sect7b_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 7B (Food Expenditure)",555060,23
+Wave 4,F15,sect8a_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 8 (Non-Food Expenditures - past 7 days)",25235,9
+Wave 4,F16,sect8b_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 8 (Non-Food Expenditures - past 30 days)",151410,9
+Wave 4,F17,sect8c_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 8 (Non-Food Expenditures - past 6 months)",206927,9
+Wave 4,F18,sect9_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 9 (Food Security)",5047,48
+Wave 4,F19,sect11_plantingw4,"Data collected through Post Planting Household Questionnaire, Section 11 (Housing)",5047,88
+Wave 4,F20,aux_plantingw4,Post Planting - interview time details,5064,71
+Wave 4,F21,sect11a_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11A (Plot Roster)",5070,10
+Wave 4,F22,sect11b1_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11B1 (Land Inventory)",11076,216
+Wave 4,F23,sect11b1q10_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11B1 (Land Inventory), question 10",1067,15
+Wave 4,F24,sect11c1a_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11C1 (Household Labor)",45635,17
+Wave 4,F25,sect11c1b_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11C1 (Hired and Exchange Labor)",6063,64
+Wave 4,F26,sect11e1_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11E (Seed Acquisition)",10223,35
+Wave 4,F27,sect11e2_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11E (Seed Acquisition), questions 12 and 19",3462,8
+Wave 4,F28,sect11f_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11F (Planted Crops)",15363,42
+Wave 4,F29,sect11i_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11I (Animal Holdings)",50673,67
+Wave 4,F30,sect11j_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11J (Animal Costs)",3877,57
+Wave 4,F31,sect11k1_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11K1 (Animal Power and Dung)",3877,11
+Wave 4,F32,sect11k2_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11K2 (Milk Production)",2514,28
+Wave 4,F33,sect11k3_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11K3 (Egg Production)",1575,20
+Wave 4,F34,sect11l1_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11L1 (Extension Services)",45420,9
+Wave 4,F35,sect11l2_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11L2 (Extension Source)",52990,21
+Wave 4,F36,sectc_plantingw4,"Data collected through Post Planting Community Questionnaire, Community Identification and Date of Interview",514,9
+Wave 4,F37,sectc1_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C1 (Respondent Characteristics)",3174,13
+Wave 4,F38,sectc2_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C2 (Food Prices)",57054,12
+Wave 4,F39,sectc3a_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C3 (Labor), questions 1 and 2",514,9
+Wave 4,F40,sectc3b_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C3 (Labor), questions 3 and 12",4290,18
+Wave 4,F41,sectc4a_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C4 (Land Prices and Credit), questions 1 to 3",3598,10
+Wave 4,F42,sectc4b_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C4 (Land Prices and Credit), question 4",514,10
+Wave 4,F43,sectc4c_plantingw4,"Data collected through Post Planting Community Questionnaire, Section C4 (Land Prices and Credit), questions 5 to 16",2056,16
+Wave 4,F45,sect2_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 2 (Education)",26557,54
+Wave 4,F46,sect3a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 3 (Labor), questions 1 to 24",26557,111
+Wave 4,F47,sect3b_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 3 (Labor), questions 50 to 51",4980,14
+Wave 4,F48,sect4a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 4 (Health)",26556,64
+Wave 4,F49,sect6_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 6 (Remittances)",19017,59
+Wave 4,F50,sect9a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm Enterprises), questions 1 to 8.",4979,16
+Wave 4,F51,sect9b_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm Enterprises)",3919,87
+Wave 4,F52,sect9c_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm Enterprises), question 13",4777,27
+Wave 4,F53,sect9d_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 9 (Non-farm Enterprises), questions 29 to 30",4979,16
+Wave 4,F54,sect10a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 10A (Meals Away from Home)",44811,9
+Wave 4,F55,sect10b_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 10B (Food Expenditures)",547360,23
+Wave 4,F56,sect10c_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 10B (Aggregate Food Consumption)",54769,8
+Wave 4,F57,sect11a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 11 (Non-Food Expenditures - past 7 days)",24895,9
+Wave 4,F58,sect11b_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 11 (Non-Food Expenditures - past 30 days)",149370,9
+Wave 4,F59,sect11c_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 11 (Non-Food Expenditures - 6 months)",204139,9
+Wave 4,F60,sect11d_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 11 (Non-Food Expenditures - 12 months)",84643,9
+Wave 4,F61,sect12_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 12 (Food Security)",4979,39
+Wave 4,F62,sect13_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 13 (Other Household Income)",19916,13
+Wave 4,F63,sect14a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 14 (Safety Nets), question 1a",4979,12
+Wave 4,F64,sect14b_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 14 (Safety Nets), questions 1 to 6",7050,47
+Wave 4,F65,sect15a_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 15A (Economic Shocks)",109538,17
+Wave 4,F66,aux_harvestw4,Post Harvest - interview time details,4979,83
+Wave 4,F67,sectaa_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Household Identification",4979,16
+Wave 4,F68,secta2a_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A2a (Household Labor)",16423,16
+Wave 4,F69,secta2b_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A2b (Hired and Exchange Labor)",5015,64
+Wave 4,F70,secta3i_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A3i (Field Crop Harvest)",14197,37
+Wave 4,F72,secta3iii_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A3iii (Tree and Permanent Crop Harvest)",1062,23
+Wave 4,F73,secta4_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A4 (Agricultural Capital)",59092,18
+Wave 4,F74,secta5b_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A5b (Extension Services)",48664,27
+Wave 4,F75,secta9a_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A9a (Fishing)",308,18
+Wave 4,F76,secta11c2_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section 11C2 (Input Use on Plot)",8293,40
+Wave 4,F77,secta11c3_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section 11C3 (Input Acquisition)",5816,22
+Wave 4,F78,secta11c3q12_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section 11C3 (Input Acquisition), question 12",4979,7
+Wave 4,F79,sectaphl1_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section PHL1 (Post-Harvest Labor - Household)",12492,14
+Wave 4,F80,sectaphl2_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section PHL2 (Post Harvest Labor - Hired and Exchange)",8765,58
+Wave 4,F81,sectc_harvestw4,"Data collected through Post Harvest Community Questionnaire, Community Identification and Date of Interview",517,7
+Wave 4,F82,sectc1_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C1 (Respondent Characteristics)",3085,13
+Wave 4,F83,sectc2_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C2 (Community Infrastructure and Transportation)",11891,16
+Wave 4,F84,sectc3_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C3 (Community Organizations)",7755,13
+Wave 4,F85,sectc4_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C4 (Community Resource Management)",3619,16
+Wave 4,F86,sectc5_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C5 (Community Changes)",15510,8
+Wave 4,F87,sectc6_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C6 (Community Key Events)",9306,13
+Wave 4,F88,sectc7_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C7 (Community Needs, Actions, and Achievements)",7755,20
+Wave 4,F89,sectc8_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C8 (Food Prices)",57387,11
+Wave 4,F90,sectc9a_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C9 (Labor), questions 1, 2b and 4",1034,10
+Wave 4,F91,sectc9b_harvestw4,"Data collected through Post Harvest Community Questionnaire, Section C9 (Labor), questions 5 to 10",4400,15
+Wave 4,F92,sect11a1_plantingw4,"Data collected through Post Planting Agriculture Questionnaire, Section 11A (Plot Roster)",11076,18
+Wave 4,F93,sect1_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Section 1 (Household Roster)",30337,55
+Wave 4,F94,secta1_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A1 (Plot Roster)",10961,31
+Wave 4,F95,nga_householdgeovars_y4,Household geovariables.,5116,37
+Wave 4,F96,nga_plotgeovariables_y4,,7354,6
+Wave 4,F97,secta3ii_harvestw4,"Data collected through Post Harvest Agriculture Questionnaire, Section A3ii (Crop Disposition)",8839,60
+Wave 4,F98,secta_plantingw4,"Data collected through Post Planting Household Questionnaire, Household Identification Information",5263,22
+Wave 4,F99,secta_harvestw4,"Data collected through Post-Harvest Household Questionnaire, Household Identification",5025,22
+Wave 4,F100,totcons_final,Aggregated consumption expenditure data,4976,64
+Wave 5,F1,secta_plantingw5,"Data collected through Post-Planting Household Questionnaire Section Cover. This section captures household-level information. The dataset includes household identifiers, enumerator and supervisor identifiers, the date and time of the interview, questions to determine whether the household is engaged in agricultural activities, and observation notes recorded by the enumerator during the interview.",5067,34
+Wave 5,F2,sect1_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1 (Household Roster). This section captures a roster of individuals living in the household, including their relationship to the household head, gender, year of birth, age, marital status, spouse identification, religion, parental status, and details for new members such as the date and reason for joining the household, as well as migration information.",32009,103
+Wave 5,F3,sect1a_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1A (Migration Past 12 Months). This section captures individual-level information. This section dataset contains the migration experiences of current household members over the past 12 months, including the reasons for migration, destinations, and purposes of their absence.",27421,55
+Wave 5,F4,sect1b_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1B (Migration Past 10 Years). This section captures individual-level information. This dataset contains information on the migration experiences of current household members over the past 10 years, excluding any migration episodes from the past 12 months that have already been reported in Section 1A.",27421,40
+Wave 5,F5,sect1ca_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1C (Absentees, question 0a). This section captures household-level information. This dataset includes a filter variable that identifies households with members who have moved away.",4771,7
+Wave 5,F6,sect1c_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1C (Absentees, questions 2-17). This section collects information on former household members who have migrated within or outside the country in the past 10 years and are not current household members.",304,31
+Wave 5,F7,sect1d_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1D (Migration Aspirations). This section records individual-level information on migration desires, plans, and unsuccessful attempts among household members aged 15 years and older.",27421,49
+Wave 5,F8,sect1e_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 1E (Remittances). This section records individual-level information on remittances received, both from abroad and within Nigeria.",27421,20
+Wave 5,F9,sect3_plantingw5,"Data collected through Post Planting Household Questionnaire Section 3 (Health). This section records individual-level information on general health status, healthcare utilization and costs, functioning and disability status, and the use of bed nets.",27421,59
+Wave 5,F10,sect4a_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 4A (Labour). This section records individual-level information on labor market participation over the past 7 days, including temporary absences, job search activities, and wage work (covering benefits, work hours, and payment).",27421,125
+Wave 5,F11,sect4b_plantingw5,Data collected through Post-Planting Household Questionnaire Section 4B (Work Activities). This section records individual-activity level information on the work activities of household members over the past 12 months.,712946,39
+Wave 5,F12,sect5a1_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 5A (Savings and Insurance, questions 1-7). This section records individual-level information on savings practices and financial practices.",27421,22
+Wave 5,F13,sect5a2_plantingw5,"Data collected through Post Planting Household Questionnaire Section 5A (Savings and Insurance, questions 16-17c). This section records household-level information on insurance coverage.",4771,23
+Wave 5,F14,sect5b_plantingw5,Data collected through Post Planting Household Questionnaire Section 5B (ICT). This section records individual-level information on access to mobile phones and Internet usage.,27421,25
+Wave 5,F15,sect5c1_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 5C (Credit, questions 1, 23 and 24). This section records household-level information on attempts to borrow money, including reasons for not doing so.",4771,18
+Wave 5,F16,sect5c2_plantingw5,"Data collected through Post Planting Household Questionnaire Section 5C (Credit, questions 2b-22). This section records household-loan level information on credit history including loans received, loans pending, and loan refusals.",683,38
+Wave 5,F17,sect6a_plantingw5,Data collected through Post-Planting Household Questionnaire Section 6A (Meals away from home). This section records household-meal level information on the value of food consumed outside the home during the past 7 days.,42939,10
+Wave 5,F18,sect6b_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 6B (Food Consumption). This section records household-food item level information on the quantity and value of food consumed within the household during the past 7 days, as well as the quantity and value of food purchased during the past 30 days.",529470,23
+Wave 5,F19,sect6c_plantingw5,Data collected through Post-Planting Household Questionnaire Section 6C (Aggregate Food Consumption). This section records household-food item level information on the number of days the household consumed each food group item during the last 7 days.,52481,11
+Wave 5,F20,sect7a_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 7 (Non-Food Expenditure, questions 1-2). This section records household-nonfood item level information on non-food expenditure during the last week.",23855,9
+Wave 5,F21,sect7b_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 7 (Non-Food Expenditure, questions 3-4). This section records household-nonfood item level information on non-food expenditure during the last month.",224237,9
+Wave 5,F22,sect7c_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 7 (Non-Food Expenditure, questions 5-6). This section records household-nonfood item level information on non-food expenditure during the last 12 months.",305344,9
+Wave 5,F23,sect8_plantingw5,"Data collected through Post-Planting Household Questionnaire Section 8 (Petrol). This section records household-level information on the experience of buying petrol over the past 30 days, including the quantity purchased, the cost, issues faced during the purchase, and reasons for buying it. It also captures awareness of the government’s petrol subsidy program and support for its reform.",4771,25
+Wave 5,F24,sect9_plantingw5,Data collected through Post-Planting Household Questionnaire Section 9 (Food Security). This section records household-level information on food security status of the household during the last 30 days/last 12 months.,4771,44
+Wave 5,F25,sect10_plantingw5,Data collected through Post-Planting Household Questionnaire Section 10 (Household Assets). This section records household-asset level information on durable goods currently possessed by the household.,200382,24
+Wave 5,F26,sect11_plantingw5,Data collected through Post-Planting Household Questionnaire Section 11 (Other Household Income). This section records household-income level information on miscellaneous income received by the household.,33397,15
+Wave 5,F27,sect11a_plantingw5,"Data collected through Post-Planting Agriculture Questionnaire Section Cover. This section captures household-level information. The dataset includes household identifiers, enumerator and supervisor identifiers, the date and time of the interview, questions to determine whether the household is engaged in agricultural activities.",4771,20
+Wave 5,F28,sect11a1_plantingw5,"Data collected through Post-Planting Agriculture Questionnaire Section 11A1 (Plot Roster). This section captures a roster of all plots owned and/or managed by the household, farmer estimated area, GPS measured area, GPS measured location of the plot, decision maker of the plot.",9232,22
+Wave 5,F29,sect11b1_plantingw5,"Data collected through Post-Planting Agriculture Questionnaire Section 11B (Land Inventory). This section records plot-level information on plot acquisition, tenure (legal title, ownership document), rental arrangement, sharecropping arrangement, use rights (collateral, inheritance).",9232,187
+Wave 5,F30,sect11c1_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 11C1 (Household Labour, questions 0-0a). This section records household-level information on household labour that worked on the plot.",3345,8
+Wave 5,F31,sect11c1a_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 11C1 (Household Labour, questions 1a-1d). This section records individual-plot level information on household labour that worked on the plot. Includes information on amount of time spent by each person.",34923,17
+Wave 5,F32,sect11c1b_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11C2 (Hired and Exchange Labour). This section records plot-level information on hired and free/exchange labour that worked on the plot. Includes information on amount of time spent by each person-type and payments made to hired labour.,4112,64
+Wave 5,F33,sect11e1_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 11E (Seed Acquisition, questions 1-15).   This section asks about the acquisition of the seeds that were used to plant the crops cultivated on the household PLOTS during this agricultural season. Information is captured at the SEED TYPE level – improved or traditional/local.",8210,36
+Wave 5,F34,sect11e2_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 11E (Seed Acquisition, questions 16-17). This section records household-level information on seed transportation costs.",3314,8
+Wave 5,F35,sect11f_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 11F (Planted Field Crops). This section captures a roster of all the field and tree crops cultivated on the plot, seeds planted, last completed production of tree/permanent crops, expected harvest.",10606,46
+Wave 5,F36,sect11i_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11I (Animal Holdings). This section records household-level information on farm animals owned by the household and commercial activity with these animals.,3650,69
+Wave 5,F37,sect11j_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11J (Animal Costs). This section records household-level information on livestock farmer caretaker activities and costs.,2963,67
+Wave 5,F38,sect11k1_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11K1 (Animal Power and Dung Sales). This section records household-level information on earnings from animal power and animal dung.,2963,19
+Wave 5,F39,sect11k2_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11K2 (Milk Production). This section records household-level information on the amount of production and commercial activity with milk.,1738,31
+Wave 5,F40,sect11k3_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11K3 (Egg Production). This section records household-level information on the amount of production and commercial activity with eggs.,1080,20
+Wave 5,F41,sect11l1_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11L1 (Extension Services). This section records household-level information on the main source (government and non-governmental) of agricultural advice.,43908,10
+Wave 5,F42,sect11l2_plantingw5,Data collected through Post Planting Agriculture Questionnaire Section 11L2 (Extension Sources). This section records household-level information on the services provided by main source of agricultural advice. Includes frequency of visits and usefulness of the information provided.,51228,18
+Wave 5,F43,sect12_plantingw5,"Data collected through Post Planting Agriculture Questionnaire Section 12 (Digital Farming Information). This section records household-level information on the farmers access, use, and experience with digital farming services in the rainy season.",4771,198
+Wave 5,F44,sectc_plantingw5,"Data collected through Post Planting Community Questionnaire Section Cover. This section records community identifier variables, enumerator and supervisor identifiers, date and time of interview.",518,9
+Wave 5,F45,sectc1_plantingw5,Data collected through Post Planting Community Questionnaire Section C1 (Respondents Characteristics). This section records respondent characteristics. Includes position in the community and education level.,3218,14
+Wave 5,F46,sectc2_plantingw5,Data collected through Post Planting Community Questionnaire Section C2 (Food Prices). This section records prices of food items in the community.,56277,15
+Wave 5,F47,sectc3a_plantingw5,"Data collected through Post Planting Community Questionnaire Section C3 (Labour, questions 1-2b). This data records the activities for which individuals in this community hire labor.",507,10
+Wave 5,F48,sectc3b_plantingw5,"Data collected through Post Planting Community Questionnaire Section C3 (Labour, questions 2-12a). This data records the labour hired for agricultural activities by famers in the community.",4085,19
+Wave 5,F49,sectc4a_plantingw5,"Data collected through Post Planting Community Questionnaire Section C4 (Land Prices and Credit, questions 1-3). This data records how land is used in the community and how households acquire access to or rights to land.",3549,11
+Wave 5,F50,sectc4b_plantingw5,"Data collected through Post Planting Community Questionnaire Section C4 (Land Prices and Credit, questions 4a-4d). This data records land prices.",507,11
+Wave 5,F51,sectc4c_plantingw5,"Data collected through Post Planting Community Questionnaire Section C4 (Land Prices and Credit, questions 5-16). This data records how individuals in the community obtain credit.",2028,17
+Wave 5,F52,sectc5_plantingw5,Data collected through Post Planting Community Questionnaire Section C5 (Infrastructure and Transportation). This data records the availability of infrastructure and the means of transportation to access it within the community.,12168,17
+Wave 5,F53,sectc6_plantingw5,Data collected through Post Planting Community Questionnaire Section C6 (Community Organizations). This data records characteristics of organizations in the community.,7605,14
+Wave 5,F54,sectc7_plantingw5,Data collected through Post Planting Community Questionnaire Section C7 (Community Resource Management). This data records the availability and management of resources within the community.,3549,17
+Wave 5,F55,secta_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section Cover. This section captures household-level information. The dataset includes household identifiers, enumerator and supervisor identifiers, the date and time of the interview, questions to determine whether the household is engaged in agricultural activities, and observation notes recorded by the enumerator during the interview.",4771,33
+Wave 5,F56,sect1_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 1 (Household Roster). This section captures a roster of individuals living in the household, including their relationship to the household head, gender, year of birth, age, marital status, spouse identification, religion, parental status, and details for new members such as the date and reason for joining the household, as well as migration information.",28256,111
+Wave 5,F57,sect2_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 2 (Education). This section records individual-level information on educational attainment, school characteristics, expenditures, and repetition.",25662,121
+Wave 5,F58,sect2b_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 2B (Early Child Development). This section records child-level information on early literacy skills, early numeracy skills, executive functioning, and socioemotional development.",25662,33
+Wave 5,F59,sect2c_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 2C (Childcare). This section records child-level information on households’ uses and/or access to childcare services.,4755,62
+Wave 5,F60,sect3a_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 3A (Subjective Skills). individual’s goal-setting capacity. This section records individual-level information on goal-setting capacity, which is the process of establishing specific, time-based behaviors that are measurable, achievable, and realistic, enabling individuals to fulfill their goals.",25662,41
+Wave 5,F61,sect3b_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 3B (Migration Aspirations). This section records individual-level information on migration desires, plans, and unsuccessful attempts among household members aged 15 years and older.",25662,114
+Wave 5,F62,sect3c_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 3C (Time Use). This section records individual-level information on the amount of time household members spend doing various daily activities including paid work, caring for children, domestic chores, and so on in the last 24 hours prior to the visit.",10241,84
+Wave 5,F63,sect3d_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 3D (Women Dietary Diversity). This section records women-level information on women’s nutrition diet for the previous day.,25662,42
+Wave 5,F64,sect4a_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 4A (Labour). This section records individual-level information on labor market participation over the past 7 days, including temporary absences, job search activities, and wage work (covering benefits, work hours, and payment).",25662,124
+Wave 5,F65,sect4b_harvestw5,Data collected through Post Harvest Household Questionnaire Section 4B (Anthropometry). This section records child-level information on assessment of the nutritional status of children who are less than 60 months.,2478,26
+Wave 5,F66,sect5a_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 5A (Meals away from home). This section records household-meal level information on the value of food consumed outside the home during the past 7 days.,9512,10
+Wave 5,F67,sect5b_harvestw5,"Data collected through Post- Harvest Household Questionnaire Section 5B (Food Consumption). This section records household-food item level information on the quantity and value of food consumed within the household during the past 7 days, as well as the quantity and value of food purchased during the past 30 days.",509220,23
+Wave 5,F68,sect5c_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 5C (Aggregate Food Consumption). This section records household-food item level information on the number of days the household consumed each food group item during the last 7 days.,56580,11
+Wave 5,F69,sect6a_harvestw5,"Data collected through Post Harvest Household Questionnaire Section 6A (Non-Food Expenditure, questions 1-2). This section records household-nonfood item level information on non-food expenditure during the last week.",23575,11
+Wave 5,F70,sect6b_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 6B (Non-Food Expenditure, questions 3-4). This section records household-nonfood item level information on non-food expenditure during the last month.",221605,10
+Wave 5,F71,sect6c_harvestw5,"Data collected through Post Harvest Household Questionnaire Section 6C (Non-Food Expenditure, questions 5-6). This section records household-nonfood item level information on non-food expenditure during the last 12 months.",301760,10
+Wave 5,F72,sect7_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 7 (Food Security). This section records household-level information on food security status of the household during the last 30 days/last 12 months.,4715,49
+Wave 5,F73,sect8a_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 8 (Non-Farm Enterprises, questions 0-1a). This section records household-level information on non-farm enterprises/activities (NFE) run by members of the household.",4715,16
+Wave 5,F74,sect8b_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 8 (Non-Farm Enterprises, questions 2a-12b, 13a-30). This section records household-NFE level information on enterprises/activities characteristics and operating status, loan, stock, costs and profits.",3436,73
+Wave 5,F75,sect8c_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 8 (Non-Farm Enterprises, questions 12b-12d). This section records individual-NFE level information on the number of months spent working in the nonfarm enterprise.",3814,28
+Wave 5,F76,sect8d_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 8D (Non-Farm Enterprises, questions 33-38). This section records household-level information on constraints to starting, operating, and growing a nonfarm enterprise (NFE).",4715,18
+Wave 5,F77,sect9_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 9 (Housing). This section records household-level information on homeownership and characteristics of home (type of roof, floor, outside wall, number of rooms, type of cookstove and cooking fuel, electricity connection, drinking water source, sanitation facility, refuse collection)",4715,121
+Wave 5,F78,sect10_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 10 (Food Consumption Shocks). This section records household-level information on the effects of external conditions on a household’s normal food consumption practices.,4715,54
+Wave 5,F79,sect11a_harvestw5,"Data collected through Post-Harvest Household Questionnaire Section 11 (Safety nets, questions 0-1a). This section records household-level information on assistance received from institutions.",4715,11
+Wave 5,F80,sect11b_harvestw5,"Data collected through Post Harvest Household Questionnaire Section 11 (Safety nets, questions 2-9). This section records household-program level information on the characteristics of the assistance received from institutions.",1720,44
+Wave 5,F81,sect12_harvestw5,Data collected through Post-Harvest Household Questionnaire Section 12 (Economic Shocks). This section records household-shock level information on economic shocks affecting the household and coping mechanism adopted by the household.,136735,18
+Wave 5,F82,sectaa_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section Cover. This section captures household-level information. The dataset includes household identifiers, enumerator and supervisor identifiers, the date and time of the interview, questions to determine whether the household is engaged in agricultural activities.",4717,14
+Wave 5,F83,secta1_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section A1 (Plot Roster). This section follows up on the use of land listed in post- planting visit, farmer estimated area, GPS measured area, GPS measured location of the plot, decision maker of the new plots (i.e. added since post-planting visit)",9176,109
+Wave 5,F84,secta2a_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section A2A (Household Labor). This section records individual-plot level information on household labour that worked on the plot. Includes information on amount of time spent by each person.,33250,19
+Wave 5,F85,secta2b_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section A2B (Hired and Exchange Labor). This section records plot-level information on hired and free/exchange labour that worked on the plot. Includes information on amount of time spent by each person-type and payments made to hired labour.,3434,70
+Wave 5,F86,secta3i_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section A3i (Field Crop Harvest). This section records household crop-level information on timing of harvest, quantity of harvested crops, estimated value, and expected harvest.",10071,43
+Wave 5,F87,secta3iii_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section A3iii (Tree and Permanent Crop Harvest). This section records household crop-level information on timing of harvest, quantity of harvested crops, and estimated value.",483,25
+Wave 5,F88,secta3ii_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section A3ii (Crop Disposition). This section records household crop-level information on sale of unprocessed crops, processing of crops, sale of processed crops, other crop disposition.",7184,60
+Wave 5,F89,sectaphl1_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section PHL1 (Post-Harvest Labour - Household). This section records household crop-level information on Household labour that worked on post-harvest activities of the harvested crops. Includes information on amount of time spent by each person.,40354,19
+Wave 5,F90,sectaphl2_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section PHL2 (Post-Harvest Labour – Hired and Exchange). This section records household crop-level information on hired and free/exchange labour that worked on post-harvest activities of the harvested crops. Includes information on amount of time spent by each person-type and payments made to hired labour.,7002,70
+Wave 5,F91,secta4_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section A4 (Agricultural Capital). This section records household-level information on ownership and value of agricultural machinery and tools owned by the household.,67592,17
+Wave 5,F92,secta5b_harvestw5,Data collected through Post-Harvest Agriculture Questionnaire Section A5B (Extension Services). This section records household-level information on services provided by various source of agricultural advice (government and non-government). Includes frequency of visits and usefulness of the information provided.,50745,29
+Wave 5,F93,secta11c2_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section 11C2 (Input use on plot). This section records plot-level information on pesticide use, herbicide use, inorganic fertilizer use, organic fertilizer use, animal traction, equipment and machinery use.",6041,83
+Wave 5,F94,secta11c3_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section 11C3 (Input Acquisition, questions 2-11).  This section records household input-level information on cost of purchased input, organic fertilizer from own production, cost of machinery.",3940,23
+Wave 5,F95,secta11c3q12_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section 11C3 (Input Acquisition, question 12. This section records household-level information on the transportation costs of inputs.",4717,7
+Wave 5,F96,secta12_harvestw5,"Data collected through Post-Harvest Agriculture Questionnaire Section 12 (Digital Farming Information). This section records household-level information on the farmers access, use, and experience with digital farming services in the rainy season.",1860,215
+Wave 5,F97,sectc_harvestw5,"Data collected through Post Harvest Community Questionnaire Section Cover. This section records community identifier variables, enumerator and supervisor identifiers, date and time of interview.",510,10
+Wave 5,F98,sectc1_harvestw5,Data collected through Post Harvest Community Questionnaire Section C1 (Respondents Characteristics). This data records This section records respondent characteristics. Includes position in the community and education level.,3202,16
+Wave 5,F99,sectc2a_harvestw5,"Data collected through Post Harvest Community Questionnaire Section C2 (Labour, questions 1-2b). This data records the activities for which individuals in this community hire labor.",508,10
+Wave 5,F100,sectc2b_harvestw5,"Data collected through Post Harvest Community Questionnaire Section C2 (Labour, questions 3-12b). This data records the labour hired for agricultural activities by famers in the community.",4191,20
+Wave 5,F101,sectc3_harvestw5,Data collected through Post Harvest Community Questionnaire Section C3 (Social Norms). This data records the appreciation of prevailing social norms.,508,32
+Wave 5,F102,sectc4_harvestw5,Data collected through Post Harvest Community Questionnaire Section C4 (Changes). This data records the changes in the community compared to 3 years ago.,15240,9
+Wave 5,F103,sectc5_harvestw5,Data collected through Post Harvest Community Questionnaire Section C5 (Key Events). This data records the key events in the community in the last 3 years.,9652,14
+Wave 5,F104,sectc6_harvestw5,"Data collected through Post Harvest Community Questionnaire Section C6 (Needs, Actions, and Achievements). This data records the discussion on the needs in the community.",7620,21
+Wave 5,F105,sectc6b_harvestw5,"Data collected through Post Harvest Community Questionnaire Section C6B (Expectations on Climate Extremes and Past Experience). This data records farmer's expectations, approaches to reducing impact and previous experiences.",2032,53
+Wave 5,F106,sectc8_harvestw5,Data collected through Post Harvest Community Questionnaire Section C8 (Food Prices). This section records prices of food items in the community.,56388,14
+Wave 5,F107,nga_householdgeovariables_y5,Household  geo variables,4883,55
+Wave 5,F108,totcons_final,Total consumption data,4715,62

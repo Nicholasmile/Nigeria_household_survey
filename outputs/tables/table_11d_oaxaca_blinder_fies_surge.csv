@@ -1,0 +1,9 @@
+Decomposition Component,Contribution_pp,Share_of_Total_Surge_Pct
+Explained: Food-Price Shock Surge (18.5% -> 78.2%),3.74,15.2
+"Explained: Climate, Health & Conflict Shocks",0.51,2.1
+Explained: Safety-Net Contraction & Credit Shift,-0.69,-2.8
+"Explained: Assets, Dwelling & Plot Tenure",-0.55,-2.3
+"Explained: Demographics, Education & Geography",0.41,1.7
+Total Explained by Observed Covariate Shifts (dX * beta_W4),3.43,14.0
+Macro Regime / Unexplained Return Shift (X_W5 * dBeta + dAlpha),21.12,86.0
+TOTAL W4 -> W5 FIES MOD/SEVERE SURGE (Y_W5 - Y_W4),24.55,100.0
