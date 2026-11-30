@@ -26,3 +26,5 @@ Thumbs.db
 .env.*
 *.key
 *.pem
+data/00_raw/
+data/01_metadata/
